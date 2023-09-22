@@ -12,7 +12,7 @@
 [Explication de comment vous avez organisé votre gestionnaire de tâches. Si vous changez en cours de route, expliquez quoi et pourquoi]
 
 ## [Gestionnaire de temps](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#gestionnaire-de-temps)
-## [Outils de communication et de partage](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#gestionnaire-de-temps-et-de-partage)
+## [Outils de communication et de partage](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#outils-de-communication-et-de-partage)
 ## [Outils de développement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#outils-de-développement)
 [IDE, extensions, test, etc...]
 
