@@ -1,3 +1,7 @@
+[Dev Web - Groupe [XX] - Projet [nom_projet]](https://github.com/EphecLLN/Dev-Web-2023/wiki#dev-web---groupe-xx---projet-nom_projet)
+[Membres du groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki#membres-du-groupe)
+
+
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 -- | -- | -- | --
 Martin Hayot | Martin-Hayot | [Lien US] | [Lien US]
