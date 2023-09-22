@@ -1,5 +1,5 @@
-[Dev Web - Groupe [XX] - Projet [nom_projet]](https://github.com/EphecLLN/Dev-Web-2023/wiki#dev-web---groupe-xx---projet-nom_projet)
-[Membres du groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki#membres-du-groupe)
+[Dev Web - Groupe 3 - Projet G-Sonde](https://github.com/EphecLLN/Dev-Web-2023Martin-Hayot/Projet-Integration-2023/wiki#dev-web---groupe-3---projet-g-sonde)
+[Membres du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#membres-du-groupe)
 
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
