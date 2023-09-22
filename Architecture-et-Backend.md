@@ -1,4 +1,4 @@
-# Architecture
+# [Architecture](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Architecture)
 [Schéma représentant l'architecture de l'application Web]
 
 [Explication textuelle du schéma]
