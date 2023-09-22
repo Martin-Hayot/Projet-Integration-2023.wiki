@@ -35,7 +35,7 @@ Date | Eléments discutés | Feedback du client
 
 [S'il y en a, quid du suivi, de la maintenance, du coût ?]
 
-# [Conception de l'UI](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#conception-de-lui)
+# [Conception de l'UI](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#Conception-de-lui)
 1. Présentation des principes de conception UI/UX
 
 [Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
