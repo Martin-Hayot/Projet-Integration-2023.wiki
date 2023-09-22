@@ -23,7 +23,7 @@
   - [Présentation globale des tests](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing#Présentation-globale-des-tests)
   - [Tests individuels](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing#Tests-individuels)
 - [Déploiement et Sécurisation](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation)
-  - [Choix du serveur](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Choix-du-serveur)
+  - [Choix du serveur](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#choix-du-serveur-dhébergement)
   - [Technique de déploiement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Technique-de-déploiement)
   - [Analyse de la sécurité](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Analyse-de-la-sécurite)
   - [Validation de la sécurité](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Validation-de-la-sécurite)
