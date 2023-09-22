@@ -19,7 +19,7 @@
 ## [Autres outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#autres-outils)
 [Quels autres outils ont été utilisés? Pourquoi?]
 
-## [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#qualité-du-code)
+# [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Qualité-du-code)
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 
 
