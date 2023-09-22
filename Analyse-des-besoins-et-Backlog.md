@@ -1,9 +1,9 @@
-# [Description du Client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#description-du-client)
+# [Description du Client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#Description-du-client)
 1. Présentation du client
 
 [notamment son domaine d'activité, son entreprise, etc... ]
 
-# [Contacts avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#contacts-avec-le-client)
+# [Contacts avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#Contacts-avec-le-client)
 1. Organisation des interactions avec le client
 2. Compte-rendu de tous les contacts avec le client
 
@@ -44,7 +44,7 @@ Date | Eléments discutés | Feedback du client
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]
 
-# [Backlog](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#backlog)
+# [Backlog](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#Backlog)
 
 
 
