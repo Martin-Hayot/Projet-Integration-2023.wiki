@@ -1,16 +1,18 @@
-Frontend
+# [Frontend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Frontend#Frontend)
 [Technologie(s) choisie(s)]
 
-Justification du choix du framework JS
+1. Justification du choix du framework JS
 
-Justification du choix pour la mise en oeuvre du CSS (Framework?)
+2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-Organisation du code
+3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
-Apparence
+4. Apparence
+
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
-Fonctionnement
+5. Fonctionnement
+
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
