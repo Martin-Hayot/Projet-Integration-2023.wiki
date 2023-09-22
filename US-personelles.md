@@ -1,4 +1,4 @@
- # [Bilan des implémentations individuelles d'US](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/CUS-personelle#bilan-des-implémentations-individuelles-dus)
+ # [Bilan des implémentations individuelles d'US](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/CUS-personelle#Bilan-des-implémentations-individuelles-dus)
 
 ## [US perso étudiant 1 [nom étud. 1]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#us-perso-%C3%A9tudiant-1-nom-%C3%A9tud-1)
 
