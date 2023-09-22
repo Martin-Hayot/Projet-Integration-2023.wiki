@@ -16,7 +16,7 @@
 ## [Outils de développement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#outils-de-développement)
 [IDE, extensions, test, etc...]
 
-## [Autres outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#autre-outils)
+## [Autres outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#autres-outils)
 [Quels autres outils ont été utilisés? Pourquoi?]
 
 ## [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#qualité-du-code)
