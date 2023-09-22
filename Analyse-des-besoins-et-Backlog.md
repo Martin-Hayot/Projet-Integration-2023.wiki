@@ -1,7 +1,7 @@
 # [Description du Client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
 1. Présentation du client
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Olivier Lambert, travaille en tant qu'informaticien.
 
 # [Contacts avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
 1. Organisation des interactions avec le client
@@ -13,15 +13,18 @@ Date | Eléments discutés | Feedback du client
 
 # Description du Projet
 1. Contexte
+Le client possède un aquarium qui prends du temps et de l'argent pour vérifier la composition de l'eau de mer.
 2. Description du besoin
-
-[claire et complète + comment il se débrouille actuellement]
+Avoir un appareil qui permet de mesurer régulierement la composition de leau en toute sécurité pour la vie dans l'aquarium. Il fait toutes les mesures actuellement à la main, ce qui prends beaucoup de temps (et d'argent car chaque mesure consomme du produit).
 
 3. Solution imaginée avec le client
+Fabriquer une sonde gérée par un microcontroller pour mesurer la composition de l'eau.
 
 [bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]
 
 4. Objectif / valeur ajoutée du projet pour le client
+
+Gagner du temps et de l'argent.
 
 5. Contraintes
 
@@ -29,6 +32,7 @@ Date | Eléments discutés | Feedback du client
 
 6. Alternatives existantes
 
+Pas de sonde connue créée sur le marché actuellement.
 [avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]
 
 7. Objectifs long terme de ce projet
