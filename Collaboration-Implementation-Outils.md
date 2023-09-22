@@ -11,15 +11,15 @@
 ## [Gestionnaire de tâches](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#gestionnaire-de-tâches)
 [Explication de comment vous avez organisé votre gestionnaire de tâches. Si vous changez en cours de route, expliquez quoi et pourquoi]
 
-## [Gestionnaire de temps](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#gestionnaire-de-temps
+## [Gestionnaire de temps](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#gestionnaire-de-temps)
 ## [Outils de communication et de partage](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#gestionnaire-de-temps-et-de-partage)
-## [Outils de développement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#outils-de-developpement)
+## [Outils de développement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#outils-de-développement)
 [IDE, extensions, test, etc...]
 
 ## [Autres outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#autre-outils)
 [Quels autres outils ont été utilisés? Pourquoi?]
 
-## [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#qualite-du-code)
+## [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#qualité-du-code)
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 
 
