@@ -17,7 +17,7 @@
   - [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Organisation-du-groupe)
   - [Ambiance dans le groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Ambiance-dans-le-groupe)
   - [Outils utilisés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Outils-utilises)
-  - [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Qualite-du-code)
+  - [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Qualité-du-code)
 - [US personnelles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles)
 - [Testing](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing)
   - [Présentation globale des tests](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing#Presentation-globale-des-tests)
