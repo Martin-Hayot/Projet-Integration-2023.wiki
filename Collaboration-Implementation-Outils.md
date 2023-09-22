@@ -4,7 +4,7 @@
 # [Ambiance dans le groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Ambiance-dans-le-groupe)
 [Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]
 
-# [Outils utilisés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#outils-utilises)
+# [Outils utilises](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#outils-utilises)
 ## [Git](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#git)
 [Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]
 
