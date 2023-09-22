@@ -11,7 +11,7 @@
 - Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent.
 - Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.
 ]
-# Backend
+# [Backend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Backend)
 [Technologie choisie]
 
 1. Justification du choix
@@ -33,7 +33,7 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 4. Fonctionnement
 [Explication du fonctionnement du backend. Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
-# Base de données
+# [Base de données](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Base-de-donnees)
 [Technologie choisie]
 
 1. Justification du choix
