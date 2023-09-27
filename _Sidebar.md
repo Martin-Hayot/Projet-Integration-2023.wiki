@@ -20,6 +20,7 @@
   - [Outils utilisés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Outils-utilises)
   - [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Qualité-du-code)
 - [Sprints](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Sprints)
+  - [Sprint 1](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Sprints#sprint-1)
 - [US personnelles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles)
 - [Testing](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing)
   - [Présentation globale des tests](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing#Présentation-globale-des-tests)
