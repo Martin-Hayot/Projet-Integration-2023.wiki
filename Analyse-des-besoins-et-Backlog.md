@@ -41,6 +41,8 @@ Pas de sonde connue créée sur le marché actuellement.
 
 [S'il y en a, quid du suivi, de la maintenance, du coût ?]
 
+# Intégration
+
 # [Conception de l'UI](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Conception-de-lui)
 1. Présentation des principes de conception UI/UX
 
