@@ -13,9 +13,12 @@ Jarod Boulanger-Flémal | JarodEphec | [Lien US] | [Lien US]
 Créer une sonde qui, à l'aide de courant alternatif, permet de mesurer plusieurs élément au sein de l'eau. Le client est le papa de Samuel Lambert qui possède un aquarium d'eau de mer. La mesure manuelle de tout les éléments dans l'eau de mer prends beaucoup de temps et d'argent.
 
 ## [Technologies choisies](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#technologies-choisies)
-- Backend :
-- Frontend :
-- ...
+- Backend : Node js/ Express js
+- Frontend : React / Capacitor js / Ionic
+- db : ?
+- orm : ?
+- gestionnaire de temps : Clockify
+- gestionnaire de tâches : Github Projects
 ## [Site du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#site-du-projet)
 [Accès au site du projet](https://url_to_fill/)
 
