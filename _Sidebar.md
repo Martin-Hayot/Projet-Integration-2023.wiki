@@ -14,6 +14,7 @@
   - [Base de données](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Base-de-donnees)
 - [Analyse technique: Frontend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Frontend)
 - [Analyse technique: API](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/API)
+- [https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Int%C3%A9gration](Intégration)
 - [Collaboration, implémentation, outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils)
   - [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Organisation-du-groupe)
   - [Ambiance dans le groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Ambiance-dans-le-groupe)
