@@ -9,8 +9,9 @@ Olivier Lambert, travaille en tant qu'informaticien.
 
 [prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]
 
-Date | Eléments discutés | Feedback du client
-27/09 | Mise en place | Avancement dans les temps
+| Date | Eléments discutés | Feedback du client |
+|--- | --- | --- | 
+| 27/09 | Mise en place | Avancement dans les temps
 
 # Description du Projet
 1. Contexte
