@@ -60,6 +60,39 @@ Tant le site web que l'application native dépend des informations fournies par 
 
 # [Backlog](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Backlog)
 
+## Personas
+
+* Visiteur : Une personne qui n’est pas encore enregistrée, navigant sur le site web/application.
+* Utilisateur : Une personne qui utilise le site, qu’elle soit enregistrée ou pas
+* Utilisateur enregistré : Une personne qui utilise le site disposant d’une sonde et d’un compte utilisateur connecté.
+## Epics et US
+* Fonctionnalité générique a un site web
+  * En tant qu’utilisateur, je souhaite être accueilli sur une page d'accueil afin d’être présenté l’utilisation du projet.
+  * En tant qu’utilisateur, je souhaite avoir une barre de navigation afin de rendre la navigation du site plus facile.
+  * En tant qu’utilisateur, je souhaite être informé des règles RGPD afin de savoir comment mes données sont utilisées et stockées.
+  * En tant qu’utilisateur, je souhaite avoir une page “à propos” afin de connaître des informations sur le site.
+* Interprétation des mesures
+  * En tant qu’utilisateur enregistré, je souhaite connaître l’état de l’eau de mon aquarium afin de pouvoir ajuster la quantité de certains éléments qui le compose.
+    * En tant qu’utilisateur enregistré, je souhaite avoir un pourcentage qui me permette de connaître rapidement l’état de l’eau pour connaître l’état général.
+    * En tant qu’utilisateur enregistré, je souhaite avoir pour chaque composant, un graphique reprenant le niveau de celui-ci pour savoir quel composant je dois rajouter dans l’aquarium.
+  * En tant qu’utilisateur enregistré, je souhaite avoir un historique de l’état de l’eau de mon aquarium afin de comprendre certains problèmes rencontrés.
+  * En tant qu’utilisateur enregistré, je souhaite avoir un graphique reprenant l’historique 
+  * En tant qu’utilisateur enregistré, j’aimerais pouvoir partager les données de mon aquarium sur un forum pour recevoir des avis et me permettre de mieux comprendre celles-ci.
+  * En tant qu’utilisateur enregistré, j’aimerais savoir comment avoir un aquarium qui est en bonne santé et quels sont les bénéfices de chaque composant de l’eau pour mieux interpréter les données.
+* Lien entre sondes et Base de données
+  * En tant qu’utilisateur enregistré, je souhaite avoir accès aux données de la sonde sur mon appareil afin de consulter les résultats.
+  * En tant qu’utilisateur enregistré, je souhaite pouvoir envoyer mes données de mon appareil au serveur afin de pouvoir consulter les résultats. 
+Réalisation d’une interface web pour utiliser la solution
+  * En tant qu’utilisateur enregistré, je souhaite visualiser les résultats de ma demande afin de bien comprendre les résultats.
+  * En tant qu’utilisateur enregistré, je souhaite pouvoir avoir un dashboard comportant des graphiques et des données synthétisées pour mieux analyser celles-ci.
+* Réalisation de l’application mobile
+  * En tant qu’utilisateur enregistré, je souhaite visualiser les résultats de ma demande afin de bien comprendre les résultats.
+Envoie des données
+  * En tant qu’utilisateur enregistré, je souhaite recevoir les résultats afin de les traiter (mails, notifs).
+  * En tant que visiteur, je souhaite avoir un compte afin d’avoir accès à toutes mes données sur mes appareils.
+
+
+
 
 
 
