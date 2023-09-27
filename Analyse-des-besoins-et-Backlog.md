@@ -43,6 +43,8 @@ Pas de sonde connue créée sur le marché actuellement.
 
 # Intégration
 
+Ce projet intègre des composants électronique sous la forme d'une sonde qui transmet et reçoit des données par le biais de variations de tension électrique. Tant le site web que l'application native dépend des informations fournies par cette sonde pour leur bon fonctionnement.
+
 # [Conception de l'UI](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Conception-de-lui)
 1. Présentation des principes de conception UI/UX
 
