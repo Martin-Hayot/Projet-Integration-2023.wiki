@@ -41,3 +41,7 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB] [Texte expliquant les diagrammes et justifiant les choix de conception]
+
+
+# Archi Sonde
+[image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ab20cd24-116f-42d5-9d3c-6dc85551f7e8)
