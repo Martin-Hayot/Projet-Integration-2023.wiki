@@ -65,6 +65,8 @@ Tant le site web que l'application native dépend des informations fournies par 
 * Visiteur : Une personne qui n’est pas encore enregistrée, navigant sur le site web/application.
 * Utilisateur : Une personne qui utilise le site, qu’elle soit enregistrée ou pas
 * Utilisateur enregistré : Une personne qui utilise le site disposant d’une sonde et d’un compte utilisateur connecté.
+* Techinicien : Une personne qui traville directement sur la sonde et ses composants.
+
 ## Epics et US
 * Fonctionnalité générique a un site web
   * En tant qu’utilisateur, je souhaite être accueilli sur une page d'accueil afin d’être présenté l’utilisation du projet.
