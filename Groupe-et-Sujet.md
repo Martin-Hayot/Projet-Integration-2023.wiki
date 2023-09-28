@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Martin Hayot | Martin-Hayot | [Lien US] | [Lien US]
 Samuel Lambert | Samaze123 | [Lien US] | [Lien US]
 Jarod Boulanger-Flémal | JarodEphec | [Lien US] | [Lien US]
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US]
+Basil Huwart | bahuwart | [Lien US] | [Lien US]
 ## [Description du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#description-du-projet)
 
 Créer une sonde qui, à l'aide de courant alternatif, permet de mesurer plusieurs élément au sein de l'eau. Le client est le papa de Samuel Lambert qui possède un aquarium d'eau de mer. La mesure manuelle de tout les éléments dans l'eau de mer prends beaucoup de temps et d'argent.
