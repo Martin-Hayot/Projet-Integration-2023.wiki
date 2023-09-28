@@ -1,3 +1,8 @@
+# [Compétences](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Conpétences)
+* Electronique
+* Sécurité
+
+
 # Sonde aquarium
 ## Schéma logique
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/9ba329ff-ac94-44d9-9f7a-4795747d6318)
