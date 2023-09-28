@@ -22,7 +22,7 @@ Créer une sonde qui, à l'aide de courant alternatif, permet de mesurer plusieu
 [Accès au site du projet](https://url_to_fill/)
 
 ## [Liens vers les outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#liens-vers-les-outils)
-- [Gestionnaire de tâches](https://url_to_fill/)
+- [Gestionnaire de tâches](https://github.com/users/Martin-Hayot/projects/2/views/1)
 - [Gestionnaire de temps](https://url_to_fill/)
 - [Fichier de suivi](https://url_to_fill/)
 - [Documentation de l'API](https://url_to_fill/)
