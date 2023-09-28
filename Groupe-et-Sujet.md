@@ -15,8 +15,7 @@ Créer une sonde qui, à l'aide de courant alternatif, permet de mesurer plusieu
 ## [Technologies choisies](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#technologies-choisies)
 - Backend : Node js/ Express js
 - Frontend : React / Capacitor js / Ionic
-- db : ?
-- orm : ?
+- db : Mongo DB
 - gestionnaire de temps : Clockify
 - gestionnaire de tâches : Github Projects
 ## [Site du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#site-du-projet)
