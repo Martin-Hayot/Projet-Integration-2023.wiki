@@ -20,9 +20,19 @@ Elle a eu lieu le jeudi 05/10/2023 au environ de 13h. Tous les membres de l'équ
 - Sur le plan éléctronique Samuel avance mais à quelques soucis en ce qui concerne les données qui sont parfois visibles en hautes fréquence mais pas en basse fréquence. Il a pris un rendez-vous avec Mr Dewulf pour en parler et trouver un solution.
 - Martin doit nous expliquer la barre de navigation et surtout l'outil qu'il utilise afin que nous puissions y travailler aussi.
 - Les US du backlog qui n'ont pas été fait sont reconduits; à cela s'ajoute:
+
+
              * Schéma de la DB et justification pour le wiki (Serge)
+
+
              * Analyse du Front et Backend (Martin)
+
+
              * Analyse intégration (Samuel)
+
+
              * Avancement sur le wiki (Jarod)
+
+
 - Diamnche à 11h nous avons une réunion en distancielle afin de voir l'avancement de chacun sur les nouvelles tâches.
 - Le lien du clokify doit être mis à jour  dans le wiki et les membres de l'équipe qui ne font pas encore parti doivent être invités
