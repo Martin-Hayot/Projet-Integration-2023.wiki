@@ -34,7 +34,7 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 [Explication du fonctionnement du backend. Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
 # [Base de données](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Base-de-donnees)
-[Technologie choisie]
+# Technologie choisie
 
 *  MongoDB
 
@@ -45,7 +45,8 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 1. Justification du choix
 
 2. Diagrammes
-![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/7a6bbb63-9571-4d9f-a1f7-6f30503544f1)
+![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
+
 
 
 [Schémas EA / Relationnel de la DB] [Texte expliquant les diagrammes et justifiant les choix de conception]
