@@ -37,6 +37,8 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
  ### Technologie choisie
 
 *  MongoDB
+Nous avons choisi MongoDB pour les raison suivante:
+Modelisation flexible:
 
 * NodeJS
 
@@ -48,6 +50,7 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
 
 2.1 Explication de la DB
+
 
 Selon le schéma nous avons 4 classes à savoir:
 User: Enregistre les données sur les utilisateurs de l'aquarium
