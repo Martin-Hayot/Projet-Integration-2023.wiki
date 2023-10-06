@@ -38,7 +38,7 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 
 *  MongoDB
 Nous avons choisi MongoDB pour les raison suivante:
-Modelisation flexible:
+MongoDB se démarque des bases de données relationnelles traditionnelles en offrant une modélisation flexible des données en utilisant des documents JSON (format BSON). Contrairement aux bases de données relationnelles qui nécessitent un schéma strict, MongoDB permet de stocker des données non structurées ou semi-structurées, ce qui est avantageux lorsque les besoins de l'application évoluent avec le temps
 
 * NodeJS
 
@@ -53,6 +53,8 @@ Modelisation flexible:
 
 
 Selon le schéma nous avons 4 classes à savoir:
+
+
 User: Enregistre les données sur les utilisateurs de l'aquarium
 Aquarium: Renseigne sur le code, nom, la date d'achat et l'utilisateur à qui il appartien
 Composant chimique: Renseigne sur le nom du composant chimique et l'unité de mesure.
