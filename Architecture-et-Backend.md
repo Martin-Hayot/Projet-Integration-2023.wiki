@@ -47,10 +47,24 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 2. Diagrammes
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
 
+2.1 Explication de la DB
+Selon le schéma nous avons 4 classes à savoir:
+User: Enregistre les données sur les utilisateurs de l'aquarium
+Aquarium: Renseigne sur le code, nom, la date d'achat et l'utilisateur à qui il appartien
+Composant chimique: Renseigne sur le nom du composant chimique et l'unité de mesure.
+Mesure: Il est née de la classe aquarium et composant chimique et nous permet de prendre les mésure de chaque composant journalièrement et aussi en fonction des heures
 
+Relations :
 
-[Schémas EA / Relationnel de la DB] [Texte expliquant les diagrammes et justifiant les choix de conception]
+Un utilisateur (User) peut posséder plusieurs aquariums (Aquarium); User (1) <-> Aquarium (N).
 
+Un aquarium (Aquarium) appartient à un utilisateur; (User) Aquarium (1) <-> User (1).
+
+Un composant chimique (ChemicalComponent) peut être utilisé dans plusieurs mesures (Mesure); ChemicalComponent (1) <-> Mesure (N).
+
+Une mesure (Mesure) est associée à un aquarium (Aquarium) et à un composant chimique (ChemicalComponent).
+Mesure (1) <-> Aquarium (1)
+Mesure (1) <-> ChemicalComponent (1)
 
 # Archi Sonde
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ab20cd24-116f-42d5-9d3c-6dc85551f7e8)
