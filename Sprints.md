@@ -12,5 +12,17 @@ Jeudi 28 septembre, nous nous sommes mis d'accord sur la répartition du travail
 * Basil : S'occupe de la page d'accueil et de l'affiche des données depuis l'api.
 * Jarod : S'occupe de l'api avec Martin
 ## Daily Scrum Meeting (+responsable)
-## Sprint Review (+responsable)
-## Sprint Retrospective (+responsable)
+## Sprint Review (Toute l'équipe)
+Lors du reprint reviews notre équipe .  Nous avons présnté à l'équipe enseignante (Mr Van Dormael et Vroman) et aux étudiants l'avancement de notre projet. A proprement parlé nous n'avons pas pu présenté une fonctionnalité; cependant la structure de la base de données a été mise en place. 
+## Sprint Retrospective (Serge)
+Elle a eu lieu le jeudi 05/10/2023 au environ de 13h. Tous les membres de l'équipe était présente à l'exception de Martin qui était en convalescence. Nous avons a eu à faire une auto-critique du travail accompli; dans ce sens,
+- Basil à quant à lui reconnu qu'il doit travailler plus
+- Sur le plan éléctronique Samuel avance mais à quelques soucis en ce qui concerne les données qui sont parfois visibles en hautes fréquence mais pas en basse fréquence. Il a pris un rendez-vous avec Mr Dewulf pour en parler et trouver un solution.
+- Martin doit nous expliquer la barre de navigation et surtout l'outil qu'il utilise afin que nous puissions y travailler aussi.
+- Les US du backlog qui n'ont pas été fait sont reconduits; à cela s'ajoute:
+             * Schéma de la DB et justification pour le wiki (Serge)
+             * Analyse du Front et Backend (Martin)
+             * Analyse intégration (Samuel)
+             * Avancement sur le wiki (Jarod)
+- Diamnche à 11h nous avons une réunion en distancielle afin de voir l'avancement de chacun sur les nouvelles tâches.
+- Le lien du clokify doit être mis à jour  dans le wiki et les membres de l'équipe qui ne font pas encore parti doivent être invités
