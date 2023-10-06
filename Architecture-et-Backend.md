@@ -48,6 +48,7 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
 
 2.1 Explication de la DB
+
 Selon le schéma nous avons 4 classes à savoir:
 User: Enregistre les données sur les utilisateurs de l'aquarium
 Aquarium: Renseigne sur le code, nom, la date d'achat et l'utilisateur à qui il appartien
@@ -56,11 +57,11 @@ Mesure: Il est née de la classe aquarium et composant chimique et nous permet d
 
 Relations :
 
-Un utilisateur (User) peut posséder plusieurs aquariums (Aquarium); User (1) <-> Aquarium (N).
+Un utilisateur (User) peut posséder plusieurs aquariums (Aquarium); User (1) <-> Aquarium (*).
 
 Un aquarium (Aquarium) appartient à un utilisateur; (User) Aquarium (1) <-> User (1).
 
-Un composant chimique (ChemicalComponent) peut être utilisé dans plusieurs mesures (Mesure); ChemicalComponent (1) <-> Mesure (N).
+Un composant chimique (ChemicalComponent) peut être utilisé dans plusieurs mesures (Mesure); ChemicalComponent (1) <-> Mesure (*).
 
 Une mesure (Mesure) est associée à un aquarium (Aquarium) et à un composant chimique (ChemicalComponent).
 Mesure (1) <-> Aquarium (1)
