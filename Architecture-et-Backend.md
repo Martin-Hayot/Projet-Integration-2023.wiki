@@ -34,7 +34,7 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 [Explication du fonctionnement du backend. Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
 # [Base de données](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Base-de-donnees)
-# Technologie choisie
+ ### Technologie choisie
 
 *  MongoDB
 
