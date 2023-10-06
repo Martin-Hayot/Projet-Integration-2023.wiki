@@ -35,7 +35,12 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 
 # [Base de données](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Base-de-donnees)
 [Technologie choisie]
-MongoDB
+
+*  MongoDB
+
+* NodeJS
+
+* Express
 
 1. Justification du choix
 
