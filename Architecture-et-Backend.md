@@ -1,3 +1,34 @@
+# Analyse Frontend
+Voici les raisons qui nous ont poussé à utiliser ionic, react et capacitor : 
+
+### 1. Compatibilité multiplateforme :
+
+Ionic avec React et Capacitor.js offre une approche de développement qui permet de créer une application qui fonctionne nativement sur plusieurs plateformes, notamment iOS, Android, et même sur le web. Cela signifie que vous pouvez tirer parti d'un codebase unique pour cibler un large éventail d'appareils, réduisant ainsi la duplication d'efforts et simplifiant la maintenance.
+
+ ### 2. Composants UI riches et prêts à l'emploi :
+
+Ionic propose une bibliothèque complète de composants d'interface utilisateur préconçus qui s'intègrent harmonieusement dans une application. Ces composants sont conçus pour ressembler à des applications natives, offrant ainsi une expérience utilisateur cohérente sur toutes les plateformes.
+
+ ### 3. React pour la productivité du développement :
+
+L'utilisation de React avec Ionic permet de bénéficier des avantages des composants réutilisables. La structure de React simplifie la création d'interfaces utilisateur interactives, tout en favorisant une logique de développement bien organisée. De plus, React possède une forte communauté et donc beaucoup de ressources pour s'inspirer, apprendre, et comprendre.
+
+### 4. Accessibilité à des plugins natifs grâce à Capacitor.js :
+
+Capacitor.js agit comme un pont entre le code web et les fonctionnalités natives des appareils. Il permet d'accéder facilement aux fonctionnalités spécifiques de chaque plateforme, en intégrant des plugins natifs pour des capacités telles que la caméra, la géolocalisation, **les notifications push**, etc.
+
+### 5. Écosystème robuste et support communautaire :
+
+Ionic et React bénéficient tous deux d'une communauté active et d'un support robuste. En choisissant ces technologies, nous avons accès à une abondance de ressources, de documentation et de forums où nous pouvons obtenir de l'aide en cas de problème.
+
+### 6. Rapidité de développement et facilité de test :
+
+Le cycle de développement est accéléré grâce à la possibilité de tester rapidement l'application sur plusieurs plateformes simultanément. Ionic propose de tester directement l'application grâce a nexus, qui permettent de visualiser instantanément les changements apportés à l'application sur des appareils mobile réels.
+
+### 7. Évolutivité et maintenance facilitée :
+
+Grâce à une codebase unique, les mises à jour et les corrections de bugs peuvent être déployées plus facilement sur toutes les plateformes. Cela réduit la complexité de la maintenance et permet de garantir la cohérence de l'expérience utilisateur.
+
 # [Architecture](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Architecture)
 [Schéma représentant l'architecture de l'application Web]
 
