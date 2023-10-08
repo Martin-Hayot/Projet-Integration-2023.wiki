@@ -44,37 +44,37 @@ Grâce à une codebase unique, les mises à jour et les corrections de bugs peuv
 ]
 # [Backend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Backend)
 
- ### Technologie choisie
+ ## Technologies choisies
+1. Justification des choix
+###  MongoDB
 
-1. MongoDB
 
-
-Tout d'abord la question s'est posée sur une base de données relationelles comme (SQL, PostgreSQL, MariaDB et ...). Nous avons opté pour une base de donnée NOSQL et en particulier MongoDB pour les raison suivantes:
+Tout d'abord la question s'est posée sur le  type de base de données à choisir: une  relationelles(SQL, PostgreSQL, MariaDB et ...) ou NOSQL. Nous avons opté pour une base de donnée NOSQL et en particulier MongoDB pour les raison suivantes:
 
 
 * Modélisation flexible : MongoDB se démarque des bases de données relationnelles traditionnelles en offrant une modélisation flexible des données en utilisant des documents JSON (format BSON). Contrairement aux bases de données relationnelles qui nécessitent un schéma strict, MongoDB permet de stocker des données non structurées ou semi-structurées, ce qui est avantageux lorsque les besoins de l'application évoluent avec le temps. 
 
 * Évolutivité horizontale : MongoDB est conçu pour l'évolutivité horizontale. Il permet de distribuer les données sur plusieurs serveurs, facilitant ainsi l'adaptation à des charges de travail élevées. Cette évolutivité horizontale est souvent considérée comme un avantage significatif par rapport aux bases de données relationnelles.
 
-* Indexation efficace : MongoDB offre des options d'indexation puissantes pour optimiser les performances des requêtes. Cela permet d'accélérer les opérations de recherche et d'agrégation, ce qui est essentiel pour les applications nécessitant des performances élevées (source : [site officiel MongoDB](https://www.mongodb.com/)).
+* Indexation efficace : MongoDB offre des options d'indexation puissantes pour optimiser les performances des requêtes. Cela permet d'accélérer les opérations de recherche et d'agrégation, ce qui est essentiel pour les applications nécessitant des performances élevées .
 
-# MongoDB vs MySQL : les différences majeures
+###  MongoDB vs MySQL : les différences majeures
 Bien que les deux systèmes présentent quelques similitudes, les différences l’emportent clairement. Voici ce qui sépare MongoDB de MySQL dans une comparaison directe :
 
-## Fonctionnement
+### Fonctionnement
 La différence la plus importante et la plus évidente touche sans aucun doute à leur mode de fonctionnement. MySQL adopte une approche relationnelle. Pour ce faire, toutes les données sont stockées dans des tables contenant des colonnes et des lignes. Elles sont ensuite reliées entre elles par une clé en passant par une requête. En revanche, MongoDB est un système orienté objet ou document. Ce faisant, les données sont stockées au format BSON, qui est similaire à JSON (JavaScript Object Notation). Elles peuvent ensuite être combinées selon les besoins dans ce qui s’appelle des « Collections ». Dans la comparaison MySQL vs MongoDB, les documents ne doivent pas respecter un schéma fixe, alors que les tables sont toujours structurées de manière identique.
 
-Les procédures de requête prennent également des formes différentes pour MySQL et MongoDB. Alors que MySQL mise entièrement sur SQL comme langage de requête et utilise la fonction join pour récupérer des données en interagissant avec d’autres tables, MongoDB adopte une approche différente. MQL (Mongo Query Language) est un langage distinct qui est dédié au traitement des données. Il offre de nombreuses fonctions CRUD (« Create, Read, Update, Delete » pour les création, lecture, mise à jour et suppression). source: (lien [https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9.])
+Les procédures de requête prennent également des formes différentes pour MySQL et MongoDB. Alors que MySQL mise entièrement sur SQL comme langage de requête et utilise la fonction join pour récupérer des données en interagissant avec d’autres tables, MongoDB adopte une approche différente. MQL (Mongo Query Language) est un langage distinct qui est dédié au traitement des données. Il offre de nombreuses fonctions CRUD (« Create, Read, Update, Delete » pour les création, lecture, mise à jour et suppression). (source: [lien] (https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9.))
 
-* NodeJS
+### NodeJS
 
 
 Il y avait d'autres alternatives à NodeJS notamment: Angular, ASP.NET, Perl, Ruby mais notre choix porte sur la technologie NodeJS pour les raisons suivantes:
 
 
-* Haute performance : Node.js est basé sur le moteur V8 de Google, ce qui lui confère des performances élevées. Il est capable de gérer de nombreuses connexions simultanées de manière asynchrone, ce qui le rend idéal pour les applications en temps réel (source : [site officiel Node.js](https://nodejs.org/)).
+* Haute performance : Node.js est basé sur le moteur V8 de Google, ce qui lui confère des performances élevées. Il est capable de gérer de nombreuses connexions simultanées de manière asynchrone, ce qui le rend idéal pour les applications en temps réel.
 
-* Évolutivité : Node.js utilise une architecture basée sur des événements et des E/S non bloquantes, ce qui le rend particulièrement adapté pour créer des applications évolutives capable de gérer un grand nombre de demandes concurrentes (source : [site officiel Node.js](https://nodejs.org/)).
+* Évolutivité : Node.js utilise une architecture basée sur des événements et des E/S non bloquantes, ce qui le rend particulièrement adapté pour créer des applications évolutives capable de gérer un grand nombre de demandes concurrentes.
 
 * Une bonne stack technique
 En utilisant du JavaScript côté serveur en backend et côté interface frontend avec les différents frameworks frontend tels que le React.js, le Next.js, Vue.Js ou Angular.js, votre application web utilise du JavaScript partout.
@@ -82,12 +82,13 @@ En utilisant du JavaScript côté serveur en backend et côté interface fronten
 * Réduire le temps de développement
 Le temps de développement peut être considérablement réduit avec le Node.js. Le code JavaScript peut être partagé sur le frontend et le backend par un seul développeur grâce au Node.js.
 
-sources:(lien [https://webvision360.com/blog/technologies-web-developpement/agence-node-js])
+(sources:[lien] (https://webvision360.com/blog/technologies-web-developpement/agence-node-js))
 
 Notre application ayant pour but de fournir l'état de l'eau d'un ou des aquarium à différents moment de la journée dont plusieurs requêtes possibles elle colle le mieux à notre application.
 
 
 * Express
+Le choix d'express s'imposait du fait d'avoir choisi NodeJS et voici les raisons qui la sous-tendent.
 
 Rapidité de développement : Express.js est reconnu pour sa simplicité et sa rapidité de développement. Il fournit une structure de base pour le développement web, ce qui permet aux développeurs de se concentrer sur la logique métier plutôt que sur les détails techniques (source : [site officiel Express.js](https://expressjs.com/)).
 
@@ -98,12 +99,13 @@ Grande adoption : Express.js est l'un des frameworks web les plus populaires pou
 
 En résumé, MongoDB se démarque par sa modélisation flexible et son évolutivité horizontale vu que notre application est appélée à évoluer, Node.js par ses performances élevées et son évolutivité, et Express.js par sa rapidité de développement et sa modularité. Ces technologies ont été choisies pour leur pertinence dans la création d'applications modernes et évolutives, et elles ont une adoption significative dans l'industrie du développement web.
 
+2. Organisation du code
 
 
-2. Diagrammes
+3. Diagrammes
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
 
-2.1 Explication de la DB
+3.1 Explication de la DB
 
 
 Selon le schéma nous avons 4 classes à savoir:
