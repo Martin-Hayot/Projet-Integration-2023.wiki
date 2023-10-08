@@ -68,14 +68,35 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
  ### Technologie choisie
 
 *  MongoDB
+
+
 Nous avons choisi MongoDB pour les raison suivante:
-MongoDB se démarque des bases de données relationnelles traditionnelles en offrant une modélisation flexible des données en utilisant des documents JSON (format BSON). Contrairement aux bases de données relationnelles qui nécessitent un schéma strict, MongoDB permet de stocker des données non structurées ou semi-structurées, ce qui est avantageux lorsque les besoins de l'application évoluent avec le temps
+Modélisation flexible : MongoDB se démarque des bases de données relationnelles traditionnelles en offrant une modélisation flexible des données en utilisant des documents JSON (format BSON). Contrairement aux bases de données relationnelles qui nécessitent un schéma strict, MongoDB permet de stocker des données non structurées ou semi-structurées, ce qui est avantageux lorsque les besoins de l'application évoluent avec le temps (source : [site officiel MongoDB](https://www.mongodb.com/)).
+
+* Évolutivité horizontale : MongoDB est conçu pour l'évolutivité horizontale. Il permet de distribuer les données sur plusieurs serveurs, facilitant ainsi l'adaptation à des charges de travail élevées. Cette évolutivité horizontale est souvent considérée comme un avantage significatif par rapport aux bases de données relationnelles (source : [site officiel MongoDB](https://www.mongodb.com/)).
+
+* Indexation efficace : MongoDB offre des options d'indexation puissantes pour optimiser les performances des requêtes. Cela permet d'accélérer les opérations de recherche et d'agrégation, ce qui est essentiel pour les applications nécessitant des performances élevées (source : [site officiel MongoDB](https://www.mongodb.com/)).
 
 * NodeJS
 
+
+* Haute performance : Node.js est basé sur le moteur V8 de Google, ce qui lui confère des performances élevées. Il est capable de gérer de nombreuses connexions simultanées de manière asynchrone, ce qui le rend idéal pour les applications en temps réel (source : [site officiel Node.js](https://nodejs.org/)).
+
+* Évolutivité : Node.js utilise une architecture basée sur des événements et des E/S non bloquantes, ce qui le rend particulièrement adapté pour créer des applications évolutives capable de gérer un grand nombre de demandes concurrentes (source : [site officiel Node.js](https://nodejs.org/)).
+
+
 * Express
 
-1. Justification du choix
+Rapidité de développement : Express.js est reconnu pour sa simplicité et sa rapidité de développement. Il fournit une structure de base pour le développement web, ce qui permet aux développeurs de se concentrer sur la logique métier plutôt que sur les détails techniques (source : [site officiel Express.js](https://expressjs.com/)).
+
+Modularité : Express.js est modulaire et offre une grande flexibilité pour ajouter des fonctionnalités personnalisées. Cela permet aux développeurs de construire des applications web adaptées à leurs besoins spécifiques (source : [site officiel Express.js](https://expressjs.com/)).
+
+Grande adoption : Express.js est l'un des frameworks web les plus populaires pour Node.js. Sa large adoption signifie qu'il dispose d'une grande communauté de développeurs, de nombreuses bibliothèques tierces et de ressources pour l'apprentissage (source : [site officiel Express.js](https://expressjs.com/)).
+
+
+En résumé, MongoDB se démarque par sa modélisation flexible et son évolutivité horizontale vu que notre application est appélée à évoluer, Node.js par ses performances élevées et son évolutivité, et Express.js par sa rapidité de développement et sa modularité. Ces technologies ont été choisies pour leur pertinence dans la création d'applications modernes et évolutives, et elles ont une adoption significative dans l'industrie du développement web.
+
+
 
 2. Diagrammes
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
