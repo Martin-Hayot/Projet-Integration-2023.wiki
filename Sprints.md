@@ -1,6 +1,6 @@
 # Sprint 1
 
-## Sprint Planning Meeting (+responsable)
+## Sprint Planning Meeting (Jarod)
 
 N'étant pas certain de la composition du groupe après le départ de certain de nos membres, nous avons retardé le commencement de notre sprint planing.
 
