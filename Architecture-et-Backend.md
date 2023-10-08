@@ -1,5 +1,5 @@
 # Analyse Frontend
-Voici les raisons qui nous ont poussé à utiliser ionic, react et capacitor : 
+Voici les raisons qui nous ont poussées à utiliser ionic, react et capacitor : 
 
 ### 1. Compatibilité multiplateforme :
 
@@ -46,6 +46,8 @@ Grâce à une codebase unique, les mises à jour et les corrections de bugs peuv
 
  ## Technologies choisies
 1. Justification des choix
+
+
 ###  MongoDB
 
 
@@ -61,13 +63,14 @@ Tout d'abord la question s'est posée sur le  type de base de données à choisi
 ###  MongoDB vs MySQL : les différences majeures
 Bien que les deux systèmes présentent quelques similitudes, les différences l’emportent clairement. Voici ce qui sépare MongoDB de MySQL dans une comparaison directe :
 
-### Fonctionnement
+
+ Fonctionnement
 La différence la plus importante et la plus évidente touche sans aucun doute à leur mode de fonctionnement. MySQL adopte une approche relationnelle. Pour ce faire, toutes les données sont stockées dans des tables contenant des colonnes et des lignes. Elles sont ensuite reliées entre elles par une clé en passant par une requête. En revanche, MongoDB est un système orienté objet ou document. Ce faisant, les données sont stockées au format BSON, qui est similaire à JSON (JavaScript Object Notation). Elles peuvent ensuite être combinées selon les besoins dans ce qui s’appelle des « Collections ». Dans la comparaison MySQL vs MongoDB, les documents ne doivent pas respecter un schéma fixe, alors que les tables sont toujours structurées de manière identique.
 
 Les procédures de requête prennent également des formes différentes pour MySQL et MongoDB. Alors que MySQL mise entièrement sur SQL comme langage de requête et utilise la fonction join pour récupérer des données en interagissant avec d’autres tables, MongoDB adopte une approche différente. MQL (Mongo Query Language) est un langage distinct qui est dédié au traitement des données. Il offre de nombreuses fonctions CRUD (« Create, Read, Update, Delete » pour les création, lecture, mise à jour et suppression). 
 
 
-(sources:[lien] (https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9))
+(sources:[lien](https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9))
 ### NodeJS
 
 
@@ -84,7 +87,7 @@ En utilisant du JavaScript côté serveur en backend et côté interface fronten
 * Réduire le temps de développement
 Le temps de développement peut être considérablement réduit avec le Node.js. Le code JavaScript peut être partagé sur le frontend et le backend par un seul développeur grâce au Node.js.
 
-(sources:[lien] (https://webvision360.com/blog/technologies-web-developpement/agence-node-js))
+(sources : [lien] (https://webvision360.com/blog/technologies-web-developpement/agence-node-js))
 
 Notre application ayant pour but de fournir l'état de l'eau d'un ou des aquarium à différents moment de la journée dont plusieurs requêtes possibles elle colle le mieux à notre application.
 
