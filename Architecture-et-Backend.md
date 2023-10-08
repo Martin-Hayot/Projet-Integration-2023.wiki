@@ -43,46 +43,48 @@ Grâce à une codebase unique, les mises à jour et les corrections de bugs peuv
 - Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.
 ]
 # [Backend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Backend)
-[Technologie choisie]
 
-1. Justification du choix
-
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres. Le choix effectué ne doit pas être trivial.
-
-Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
-
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
-2. Organisation du code
-
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
-
-3. Diagramme de classes UML
-[Diagramme de classes] [Explication textuelle du diagramme de classes]
-
-4. Fonctionnement
-[Explication du fonctionnement du backend. Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
-
-# [Base de données](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Base-de-donnees)
  ### Technologie choisie
 
-*  MongoDB
+1. MongoDB
 
 
-Nous avons choisi MongoDB pour les raison suivante:
-Modélisation flexible : MongoDB se démarque des bases de données relationnelles traditionnelles en offrant une modélisation flexible des données en utilisant des documents JSON (format BSON). Contrairement aux bases de données relationnelles qui nécessitent un schéma strict, MongoDB permet de stocker des données non structurées ou semi-structurées, ce qui est avantageux lorsque les besoins de l'application évoluent avec le temps (source : [site officiel MongoDB](https://www.mongodb.com/)).
+Tout d'abord la question s'est posée sur une base de données relationelles comme (SQL, PostgreSQL, MariaDB et ...). Nous avons opté pour une base de donnée NOSQL et en particulier MongoDB pour les raison suivantes:
 
-* Évolutivité horizontale : MongoDB est conçu pour l'évolutivité horizontale. Il permet de distribuer les données sur plusieurs serveurs, facilitant ainsi l'adaptation à des charges de travail élevées. Cette évolutivité horizontale est souvent considérée comme un avantage significatif par rapport aux bases de données relationnelles (source : [site officiel MongoDB](https://www.mongodb.com/)).
+
+* Modélisation flexible : MongoDB se démarque des bases de données relationnelles traditionnelles en offrant une modélisation flexible des données en utilisant des documents JSON (format BSON). Contrairement aux bases de données relationnelles qui nécessitent un schéma strict, MongoDB permet de stocker des données non structurées ou semi-structurées, ce qui est avantageux lorsque les besoins de l'application évoluent avec le temps. 
+
+* Évolutivité horizontale : MongoDB est conçu pour l'évolutivité horizontale. Il permet de distribuer les données sur plusieurs serveurs, facilitant ainsi l'adaptation à des charges de travail élevées. Cette évolutivité horizontale est souvent considérée comme un avantage significatif par rapport aux bases de données relationnelles.
 
 * Indexation efficace : MongoDB offre des options d'indexation puissantes pour optimiser les performances des requêtes. Cela permet d'accélérer les opérations de recherche et d'agrégation, ce qui est essentiel pour les applications nécessitant des performances élevées (source : [site officiel MongoDB](https://www.mongodb.com/)).
 
+# MongoDB vs MySQL : les différences majeures
+Bien que les deux systèmes présentent quelques similitudes, les différences l’emportent clairement. Voici ce qui sépare MongoDB de MySQL dans une comparaison directe :
+
+## Fonctionnement
+La différence la plus importante et la plus évidente touche sans aucun doute à leur mode de fonctionnement. MySQL adopte une approche relationnelle. Pour ce faire, toutes les données sont stockées dans des tables contenant des colonnes et des lignes. Elles sont ensuite reliées entre elles par une clé en passant par une requête. En revanche, MongoDB est un système orienté objet ou document. Ce faisant, les données sont stockées au format BSON, qui est similaire à JSON (JavaScript Object Notation). Elles peuvent ensuite être combinées selon les besoins dans ce qui s’appelle des « Collections ». Dans la comparaison MySQL vs MongoDB, les documents ne doivent pas respecter un schéma fixe, alors que les tables sont toujours structurées de manière identique.
+
+Les procédures de requête prennent également des formes différentes pour MySQL et MongoDB. Alors que MySQL mise entièrement sur SQL comme langage de requête et utilise la fonction join pour récupérer des données en interagissant avec d’autres tables, MongoDB adopte une approche différente. MQL (Mongo Query Language) est un langage distinct qui est dédié au traitement des données. Il offre de nombreuses fonctions CRUD (« Create, Read, Update, Delete » pour les création, lecture, mise à jour et suppression). source: (lien [https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9.])
+
 * NodeJS
+
+
+Il y avait d'autres alternatives à NodeJS notamment: Angular, ASP.NET, Perl, Ruby mais notre choix porte sur la technologie NodeJS pour les raisons suivantes:
 
 
 * Haute performance : Node.js est basé sur le moteur V8 de Google, ce qui lui confère des performances élevées. Il est capable de gérer de nombreuses connexions simultanées de manière asynchrone, ce qui le rend idéal pour les applications en temps réel (source : [site officiel Node.js](https://nodejs.org/)).
 
 * Évolutivité : Node.js utilise une architecture basée sur des événements et des E/S non bloquantes, ce qui le rend particulièrement adapté pour créer des applications évolutives capable de gérer un grand nombre de demandes concurrentes (source : [site officiel Node.js](https://nodejs.org/)).
+
+* Une bonne stack technique
+En utilisant du JavaScript côté serveur en backend et côté interface frontend avec les différents frameworks frontend tels que le React.js, le Next.js, Vue.Js ou Angular.js, votre application web utilise du JavaScript partout.
+
+* Réduire le temps de développement
+Le temps de développement peut être considérablement réduit avec le Node.js. Le code JavaScript peut être partagé sur le frontend et le backend par un seul développeur grâce au Node.js.
+
+sources:(lien [https://webvision360.com/blog/technologies-web-developpement/agence-node-js])
+
+Notre application ayant pour but de fournir l'état de l'eau d'un ou des aquarium à différents moment de la journée dont plusieurs requêtes possibles elle colle le mieux à notre application.
 
 
 * Express
