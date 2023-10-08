@@ -11,7 +11,6 @@ Jeudi 28 septembre, nous nous sommes mis d'accord sur la répartition du travail
 * Martin : S'occupe de la navbar et de l'api.
 * Basil : S'occupe de la page d'accueil et de l'affiche des données depuis l'api.
 * Jarod : S'occupe de l'api avec Martin
-## Daily Scrum Meeting (+responsable)
 ## Sprint Review (Toute l'équipe)
 Lors du reprint reviews notre équipe .  Nous avons présnté à l'équipe enseignante (Mr Van Dormael et Vroman) et aux étudiants l'avancement de notre projet. A proprement parlé nous n'avons pas pu présenté une fonctionnalité; cependant la structure de la base de données a été mise en place.
 Un test avec le Raspberry pi a été fait ou suite à un clique le microcontroleur envoyait des données aléatoires à l'application 
