@@ -48,7 +48,7 @@ Grâce à une codebase unique, les mises à jour et les corrections de bugs peuv
 1. Justification des choix
 
 
-###  MongoDB
+###  1.1 MongoDB
 
 
 Tout d'abord la question s'est posée sur le  type de base de données à choisir: une  relationelles(SQL, PostgreSQL, MariaDB et ...) ou NOSQL. Nous avons opté pour une base de donnée NOSQL et en particulier MongoDB pour les raison suivantes:
@@ -67,11 +67,10 @@ Bien que les deux systèmes présentent quelques similitudes, les différences l
  Fonctionnement
 La différence la plus importante et la plus évidente touche sans aucun doute à leur mode de fonctionnement. MySQL adopte une approche relationnelle. Pour ce faire, toutes les données sont stockées dans des tables contenant des colonnes et des lignes. Elles sont ensuite reliées entre elles par une clé en passant par une requête. En revanche, MongoDB est un système orienté objet ou document. Ce faisant, les données sont stockées au format BSON, qui est similaire à JSON (JavaScript Object Notation). Elles peuvent ensuite être combinées selon les besoins dans ce qui s’appelle des « Collections ». Dans la comparaison MySQL vs MongoDB, les documents ne doivent pas respecter un schéma fixe, alors que les tables sont toujours structurées de manière identique.
 
-Les procédures de requête prennent également des formes différentes pour MySQL et MongoDB. Alors que MySQL mise entièrement sur SQL comme langage de requête et utilise la fonction join pour récupérer des données en interagissant avec d’autres tables, MongoDB adopte une approche différente. MQL (Mongo Query Language) est un langage distinct qui est dédié au traitement des données. Il offre de nombreuses fonctions CRUD (« Create, Read, Update, Delete » pour les création, lecture, mise à jour et suppression). 
+Les procédures de requête prennent également des formes différentes pour MySQL et MongoDB. Alors que MySQL mise entièrement sur SQL comme langage de requête et utilise la fonction join pour récupérer des données en interagissant avec d’autres tables, MongoDB adopte une approche différente. MQL (Mongo Query Language) est un langage distinct qui est dédié au traitement des données. Il offre de nombreuses fonctions CRUD (« Create, Read, Update, Delete » pour les création, lecture, mise à jour et suppression). (sources:[lien](https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9))
 
 
-(sources:[lien](https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9))
-### NodeJS
+### 1.2 NodeJS
 
 
 Il y avait d'autres alternatives à NodeJS notamment: Angular, ASP.NET, Perl, Ruby mais notre choix porte sur la technologie NodeJS pour les raisons suivantes:
@@ -87,19 +86,19 @@ En utilisant du JavaScript côté serveur en backend et côté interface fronten
 * Réduire le temps de développement
 Le temps de développement peut être considérablement réduit avec le Node.js. Le code JavaScript peut être partagé sur le frontend et le backend par un seul développeur grâce au Node.js.
 
-(sources : [lien] (https://webvision360.com/blog/technologies-web-developpement/agence-node-js))
+(sources : [lien](https://webvision360.com/blog/technologies-web-developpement/agence-node-js))
 
 Notre application ayant pour but de fournir l'état de l'eau d'un ou des aquarium à différents moment de la journée dont plusieurs requêtes possibles elle colle le mieux à notre application.
 
 
-* Express
+### 1.3 Express
 Le choix d'express s'imposait du fait d'avoir choisi NodeJS et voici les raisons qui la sous-tendent.
 
-Rapidité de développement : Express.js est reconnu pour sa simplicité et sa rapidité de développement. Il fournit une structure de base pour le développement web, ce qui permet aux développeurs de se concentrer sur la logique métier plutôt que sur les détails techniques (source : [site officiel Express.js](https://expressjs.com/)).
+Rapidité de développement : Express.js est reconnu pour sa simplicité et sa rapidité de développement. Il fournit une structure de base pour le développement web, ce qui permet aux développeurs de se concentrer sur la logique métier plutôt que sur les détails techniques.
 
-Modularité : Express.js est modulaire et offre une grande flexibilité pour ajouter des fonctionnalités personnalisées. Cela permet aux développeurs de construire des applications web adaptées à leurs besoins spécifiques (source : [site officiel Express.js](https://expressjs.com/)).
+Modularité : Express.js est modulaire et offre une grande flexibilité pour ajouter des fonctionnalités personnalisées. Cela permet aux développeurs de construire des applications web adaptées à leurs besoins spécifiques.
 
-Grande adoption : Express.js est l'un des frameworks web les plus populaires pour Node.js. Sa large adoption signifie qu'il dispose d'une grande communauté de développeurs, de nombreuses bibliothèques tierces et de ressources pour l'apprentissage (source : [site officiel Express.js](https://expressjs.com/)).
+Grande adoption : Express.js est l'un des frameworks web les plus populaires pour Node.js. Sa large adoption signifie qu'il dispose d'une grande communauté de développeurs, de nombreuses bibliothèques tierces et de ressources pour l'apprentissage (source :[site officiel Express.js](https://expressjs.com/)).
 
 
 En résumé, MongoDB se démarque par sa modélisation flexible et son évolutivité horizontale vu que notre application est appélée à évoluer, Node.js par ses performances élevées et son évolutivité, et Express.js par sa rapidité de développement et sa modularité. Ces technologies ont été choisies pour leur pertinence dans la création d'applications modernes et évolutives, et elles ont une adoption significative dans l'industrie du développement web.
@@ -111,6 +110,9 @@ En résumé, MongoDB se démarque par sa modélisation flexible et son évolutiv
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
 
 3.1 Explication de la DB
+
+
+3.2 Explication du schéma
 
 
 Selon le schéma nous avons 4 classes à savoir:
