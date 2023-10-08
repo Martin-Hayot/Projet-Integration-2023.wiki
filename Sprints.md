@@ -36,3 +36,23 @@ Elle a eu lieu le jeudi 05/10/2023 au environ de 13h. Tous les membres de l'équ
 
 - Diamnche à 11h nous avons une réunion en distancielle afin de voir l'avancement de chacun sur les nouvelles tâches.
 - Le lien du clokify doit être mis à jour  dans le wiki et les membres de l'équipe qui ne font pas encore parti doivent être invités
+
+# Sprint 2
+
+## Sprint Planning Meeting (Martin)
+
+Le 08/10/2023 à 11h a débuté la réunion pour le 2 sprints. 
+
+La réunion à eu lien sur Discord. Etait présent tous les membre à l'exception de Basil. La réunion a duré 1h25.
+
+Pour la DB après explication nous avons convenu de revenu à la structure de la version précédente.
+Martin nous a présenté les outils Ionic, Capacitor et  TailWindCS
+
+
+- US Authentification avec la DB: Serge
+- US Authentifaction Google: Martin
+- US Page CRUD Tuilisateur et Composant chimiques Samuel & Serge
+- US Visualisation des graphiques sur l'état d'un composant d'un aquarium.
+- US Page d'accueil à finaliser: Basil
+
+Le mercredi à 14h nous feront une réunion pour voir l'état d'avancement et préparer la présentation de jeudi prochain
