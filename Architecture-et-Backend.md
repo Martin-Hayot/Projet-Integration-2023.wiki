@@ -45,11 +45,10 @@ Grâce à une codebase unique, les mises à jour et les corrections de bugs peuv
 # [Backend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Backend)
 
  ## Technologies choisies
-1. Justification des choix
+### 1. Justification des choix
 
 
 ###  1.1 MongoDB
-
 
 Tout d'abord la question s'est posée sur le  type de base de données à choisir: une  relationelles(SQL, PostgreSQL, MariaDB et ...) ou NOSQL. Nous avons opté pour une base de donnée NOSQL et en particulier MongoDB pour les raison suivantes:
 
@@ -60,7 +59,7 @@ Tout d'abord la question s'est posée sur le  type de base de données à choisi
 
 * Indexation efficace : MongoDB offre des options d'indexation puissantes pour optimiser les performances des requêtes. Cela permet d'accélérer les opérations de recherche et d'agrégation, ce qui est essentiel pour les applications nécessitant des performances élevées .
 
-###  MongoDB vs MySQL : les différences majeures
+### 1.1.a MongoDB vs MySQL : les différences majeures
 Bien que les deux systèmes présentent quelques similitudes, les différences l’emportent clairement. Voici ce qui sépare MongoDB de MySQL dans une comparaison directe :
 
 
@@ -70,10 +69,10 @@ La différence la plus importante et la plus évidente touche sans aucun doute �
 Les procédures de requête prennent également des formes différentes pour MySQL et MongoDB. Alors que MySQL mise entièrement sur SQL comme langage de requête et utilise la fonction join pour récupérer des données en interagissant avec d’autres tables, MongoDB adopte une approche différente. MQL (Mongo Query Language) est un langage distinct qui est dédié au traitement des données. Il offre de nombreuses fonctions CRUD (« Create, Read, Update, Delete » pour les création, lecture, mise à jour et suppression). (sources:[lien](https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/mysql-vs-mongodb/#:~:text=Avantages%20et%20inconv%C3%A9nients%20de%20MongoDB,-Avantages%20%3A&text=Souplesse%20%3A%20MongoDB%20est%20tr%C3%A8s%20flexible,de%20vue%20de%20la%20s%C3%A9curit%C3%A9))
 
 
-### 1.2 NodeJS
+### 1.2 Node.js
 
 
-Il y avait d'autres alternatives à NodeJS notamment: Angular, ASP.NET, Perl, Ruby mais notre choix porte sur la technologie NodeJS pour les raisons suivantes:
+Il y avait d'autres alternatives à Node.js notamment: Angular, ASP.NET, Perl, Ruby mais notre choix porte sur la technologie Node js pour les raisons suivantes:
 
 
 * Haute performance : Node.js est basé sur le moteur V8 de Google, ce qui lui confère des performances élevées. Il est capable de gérer de nombreuses connexions simultanées de manière asynchrone, ce qui le rend idéal pour les applications en temps réel.
