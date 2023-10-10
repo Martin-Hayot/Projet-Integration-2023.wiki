@@ -24,7 +24,7 @@ Créer une sonde qui, à l'aide de courant alternatif, permet de mesurer plusieu
 
 ## [Liens vers les outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#liens-vers-les-outils)
 - [Gestionnaire de tâches](https://github.com/users/Martin-Hayot/projects/2/views/1)
-- [Gestionnaire de temps](https://app.clockify.me/shared/65254fe0712e7574332f1ee1)
+- [Gestionnaire de temps](https://app.clockify.me/shared/65254fe568e5bd34b2c8f361)
 - [Fichier de suivi](https://url_to_fill/)
 - [Documentation de l'API](https://url_to_fill/)
 - [Vidéo de présentation du projet final](https://url_to_fill/)
