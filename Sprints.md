@@ -46,13 +46,17 @@ Le 08/10/2023 à 11h a débuté la réunion pour le 2 sprints.
 La réunion à eu lien sur Discord. Etait présent tous les membre à l'exception de Basil. La réunion a duré 1h25.
 
 Pour la DB après explication nous avons convenu de revenu à la structure de la version précédente.
-Martin nous a présenté les outils Ionic, Capacitor et  TailWindCS
+Martin nous a présenté les outils Ionic, Capacitor et  TailWindCSS
 
 
 - US Authentification avec la DB: Serge
-- US Authentifaction Google: Martin
+- US Authentification Google: Martin
 - US Page CRUD Tuilisateur et Composant chimiques Samuel & Serge
 - US Visualisation des graphiques sur l'état d'un composant d'un aquarium.
 - US Page d'accueil à finaliser: Basil
 
 Le mercredi à 14h nous feront une réunion pour voir l'état d'avancement et préparer la présentation de jeudi prochain
+
+## Sprint restrospective (Basil)
+
+nous avons remarqué que l'un des problèmes de notre organisation est le manque de description des US ainsi que leur mauvaise gestion vis à vis de le leur validation. La communication aussi est parfois bancale, nous devons systématiquement communiqué chaque actions que nous faisons sur le code ainsi que chaque modification sur le code d'une autre personne. nous revoyons aussi les erreurs et incompréhensions des choix pris et du code qui a été implémenté, il faut bien que tout le monde soit au courant de ce que chacun a fait et de ce que chacun fera pour éviter des incompréhension du code et pour comprendre la direction que va prendre la suite du projet.
