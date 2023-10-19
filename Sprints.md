@@ -66,3 +66,10 @@ nous avons remarqué que l'un des problèmes de notre organisation est le manque
 ## Sprint meeting (Basil)
 
 Nous allons ajouter dans le github Project l'analyse authentification et l'architecture backend, celle-ci est importante pour définir avant sur quelle architecture nous allons partir pour éviter des incompréhensions et des mauvais choix. Les choix d'authentifications sont aussi primordiaux car cela est crucial pour la sécurité des utilisateurs. Pour ce sprint meeting, nous nous concentrons principalement sur les choix d'architectures sur tout point de vus (db, backend, api, sécu etc...).
+
+* Martin et Samuel vont travailler sur les refresh token
+* Jarod va faire le graphique et le déploiement continue du backend
+* Samuel continue aussi la sonde
+* Serge va faire le dashboard
+* Martin va aussi faire son US perso
+* Basil va un bouton de lancement de la sonde
