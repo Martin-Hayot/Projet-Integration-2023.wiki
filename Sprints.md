@@ -59,4 +59,10 @@ Le mercredi à 14h nous feront une réunion pour voir l'état d'avancement et pr
 
 ## Sprint restrospective (Basil)
 
-nous avons remarqué que l'un des problèmes de notre organisation est le manque de description des US ainsi que leur mauvaise gestion vis à vis de le leur validation. La communication aussi est parfois bancale, nous devons systématiquement communiqué chaque actions que nous faisons sur le code ainsi que chaque modification sur le code d'une autre personne. nous revoyons aussi les erreurs et incompréhensions des choix pris et du code qui a été implémenté, il faut bien que tout le monde soit au courant de ce que chacun a fait et de ce que chacun fera pour éviter des incompréhension du code et pour comprendre la direction que va prendre la suite du projet.
+nous avons remarqué que l'un des problèmes de notre organisation est le manque de description des US ainsi que leur mauvaise gestion vis à vis de le leur validation. La communication aussi est parfois bancale, nous devons systématiquement communiqué chaque actions que nous faisons sur le code ainsi que chaque modification sur le code d'une autre personne. nous revoyons aussi les erreurs et incompréhensions des choix pris et du code qui a été implémenté, il faut bien que tout le monde soit au courant de ce que chacun a fait et de ce que chacun fera pour éviter des incompréhension du code et pour comprendre la direction que va prendre la suite du projet. Les professeurs avaient néanmoins l'air enthousiastes par rapport au projet d'un point de vu technique.
+
+# Sprint 3
+
+## Sprint meeting (Basil)
+
+Nous allons ajouter dans le github Project l'analyse authentification et l'architecture backend, celle-ci est importante pour définir avant sur quelle architecture nous allons partir pour éviter des incompréhensions et des mauvais choix. Les choix d'authentifications sont aussi primordiaux car cela est crucial pour la sécurité des utilisateurs. Pour ce sprint meeting, nous nous concentrons principalement sur les choix d'architectures sur tout point de vus (db, backend, api, sécu etc...).
