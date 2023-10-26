@@ -9,14 +9,21 @@
 # Sonde aquarium
 ## [Schémas logiques](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Schémas-logiques)
 Au début du projet, on comptais partir sur le schéma si dessous : 
-- <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/32fdd49c-7978-4137-8881-289d3e887f29" width="700">
+ - <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/32fdd49c-7978-4137-8881-289d3e887f29" width="700">
 
-- Sur la pin D3 de l'Arduino, il y a le signal carré qui sort. Il passe dans un diviseur de tension qui réduit le signal carré qui était de 5V à un signal carré de 1V. On divise le signal à 1V pour éviter que le signal électrique fasse une électrolyse de l'eau. Il passe dans un suiveur de tension créé avec un amplificateur opérationel. Le signal carré passe ensuite dans la sonde, qui est par après réamplifier a 5V pour plus de précision lors de la mesure sur la pin A2 de l'Arduino.
+ 1. Sur la pin D3 de l'Arduino, il y a le signal carré qui sort. 
+ 2. Il passe dans un diviseur de tension qui réduit le signal carré qui était de 5V à un signal carré de 1V. On divise le signal à 1V pour éviter que le 
+signal électrique fasse une électrolyse de l'eau.
+ 3. Il passe dans un suiveur de tension créé avec un amplificateur opérationel.
+ 4. Le signal carré divisé passe ensuite dans la sonde.
+ 5. Le signal est par après réamplifier à 5V pour plus de précision lors de la mesure sur la pin A2 de l'Arduino.
+ 6. Mesure du signal par l'Arduino sur sa pin A3.
 
 - <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/9ba329ff-ac94-44d9-9f7a-4795747d6318" width="700">
 
   - Ajout depuis le dernier circuit :
     - La différence de potentiel aux bornes de la sonde est de 0.5V.
+- <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ec85a1e1-24de-42ed-b7ee-56fa143ddd21" width="700">
 
 ## [Problèmes rencontrés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Problèmes-rencontrés)
 
