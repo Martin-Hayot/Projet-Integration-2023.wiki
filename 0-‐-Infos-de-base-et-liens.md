@@ -1,5 +1,5 @@
 # [Dev Web - Groupe 3 - Projet G-Sonde](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#dev-web---groupe-3---projet-g-sonde)
-A# . [Membres du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#membres-du-groupe)
+#A [Membres du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#membres-du-groupe)
 
 
 Nom | Pseudo Github | US personelle
