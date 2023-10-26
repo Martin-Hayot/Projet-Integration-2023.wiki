@@ -25,6 +25,8 @@ _Problème à cause de l'amplificateur opérationnel pas fait pour être à 1Mhz
 _Pas de problème à 1Khz_
 
 # Evolution des composant électroniques
+- Microcontroleur
+  - Aduino Nano : Pas de puce WIFI
 - Amplificateur opérationel (**AOP**) 
   - _TL3472_ : N'est pas adapté aux hautes fréquences et réduisait la qualité du signal.
   - _AD8092_ : AOP utilisable en hautes fréquences qui ne réduit pas la qualité du signal.
