@@ -12,7 +12,7 @@ Au début du projet, on comptais partir sur le schéma si dessous :
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/9ba329ff-ac94-44d9-9f7a-4795747d6318)
 
 ### Explication du schéma
-- Sur la pin D3 de l'Arduino, il y a le signal carré qui sort. Il passe dans un diviseur de tension qui reduit le signal carré qui était de 5V a un signal carré de 1V. On divise le signal à 1V pour éviter que le signal électrique fasse une électrolyse de l'eau. Il passe dans un suiveur de tension créé avec un amplificateur opérationel. Le signal carré passe ensuite dans la sonde, qui est par après réamplifier a 5V pour plus de précision lors de la mesure sur la pin A2 de l'Arduino.
+- Sur la pin D3 de l'Arduino, il y a le signal carré qui sort. Il passe dans un diviseur de tension qui réduit le signal carré qui était de 5V à un signal carré de 1V. On divise le signal à 1V pour éviter que le signal électrique fasse une électrolyse de l'eau. Il passe dans un suiveur de tension créé avec un amplificateur opérationel. Le signal carré passe ensuite dans la sonde, qui est par après réamplifier a 5V pour plus de précision lors de la mesure sur la pin A2 de l'Arduino.
 
 Au fur et à mesure de l'avancement du projet, on s'est rendu compte que ce n'étais pas la bonne solution. Voici les différentes parties du nouveau circuit : 
 
@@ -21,12 +21,12 @@ Au fur et à mesure de l'avancement du projet, on s'est rendu compte que ce n'é
 [Liens vers un document google doc avec les problèmes  de la sonde rencontrés](https://docs.google.com/document/d/1WZ1pL-XAhpqG0JJ_tg6a7hokj7bO9IhJm1mDZTas31w/edit?usp=sharing)
 
 # Evolution des composant électroniques
-- Microcontroleur
+- Microcontroleur :
   - Aduino Nano : Pas de puce WIFI
-- Amplificateur opérationel (**AOP**) 
+- Amplificateur opérationel (**AOP**) :
   - _NE5532P_ : N'est pas adapté aux hautes fréquences et réduisait la qualité du signal.
   - _TL3472_ : Malgré la documentation, n'arrive pas a suivre à de aussi hautes fréquences.
   - _AD8092_ : AOP utilisable en hautes fréquences qui ne réduit pas la qualité du signal.
-- Résistances 
+- Résistances :
   - _Résistances à film métalique_ : Création d'inductances parasites dans le circuit due aux hautes fréquences.
   - _Résistances SMD hautes fréquences_ : Utilisable en hautes fréquences sans créer d'inductances.
