@@ -4,21 +4,21 @@ Si URL :
 
 - Auteur, titre, date de publication, URL, date de consultation
 
-Atlassian, Gitflow Workflow https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow consulté le 21/9/2023
+* Atlassian, Gitflow Workflow https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow consulté le 21/9/2023
 
-pas de nom d'auteur, A cross-platform native runtime for web apps https://capacitorjs.com/ consulté le 21/9/2023
+* pas de nom d'auteur, A cross-platform native runtime for web apps https://capacitorjs.com/ consulté le 21/9/2023
 
-pas de nom d'auteur, Qu'est-ce qu'Electron ?, https://www.electronjs.org/fr/docs/latest/ consulté le 21/9/2023
+* pas de nom d'auteur, Qu'est-ce qu'Electron ?, https://www.electronjs.org/fr/docs/latest/ consulté le 21/9/2023
 
-Code Swag, Ionic Capacitor Tutorial - Ionic Build Android & Ionic Build iOS, https://www.youtube.com/watch?v=y_UUjPkxlZ0, consulté le 21/9/2023
+* Code Swag, Ionic Capacitor Tutorial - Ionic Build Android & Ionic Build iOS, https://www.youtube.com/watch?v=y_UUjPkxlZ0, consulté le 21/9/2023
 
-pas de nom d'auteur, Introduction to Ionic, https://ionicframework.com/docs, consulté le 24/9/2023
+* pas de nom d'auteur, Introduction to Ionic, https://ionicframework.com/docs, consulté le 24/9/2023
 
-freeCodeCamp.org Ionic & Capacitor for Building Native Mobile Apps – Full Course for Beginners, https://www.youtube.com/watch?v=K7ghUiXLef8 consulté le 24/9/2023 
+* freeCodeCamp.org Ionic & Capacitor for Building Native Mobile Apps – Full Course for Beginners, https://www.youtube.com/watch?v=K7ghUiXLef8 consulté le 24/9/2023 
 
-David Mellul, Node + Express + LetsEncrypt : Generate a free SSL certificate and run an HTTPS server in 5 minutes or less, https://itnext.io/node-express-letsencrypt-generate-a-free-ssl-certificate-and-run-an-https-server-in-5-minutes-a730fbe528ca consulté le 7/10/2023
+* David Mellul, Node + Express + LetsEncrypt : Generate a free SSL certificate and run an HTTPS server in 5 minutes or less, https://itnext.io/node-express-letsencrypt-generate-a-free-ssl-certificate-and-run-an-https-server-in-5-minutes-a730fbe528ca consulté le 7/10/2023
 
-Traversy Media, Automatic Deployment With Github Actions, https://www.youtube.com/watch?v=X3F3El_yvFg consulté le 19/10/2023
+* Traversy Media, Automatic Deployment With Github Actions, https://www.youtube.com/watch?v=X3F3El_yvFg consulté le 19/10/2023
 
 
 Si document publié :
