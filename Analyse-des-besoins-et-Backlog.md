@@ -18,15 +18,15 @@ Olivier Lambert possède un aquarium d'eau de mer depuis 15 ans. A possédé plu
 
 # Description du Projet
 1. Contexte
-Le client possède un aquarium qui prends du temps et de l'argent pour vérifier la composition de l'eau de mer.
+Le client possède un aquarium qui prends du temps et de l'argent pour vérifier la composition de l'eau de mer. Le client aimerait pouvoir, a l'aide d'un site internet ou de son téléphone, voir la concentration des différents éléments de son aquarium.
+
 2. Description du besoin
-Avoir un appareil qui permet de mesurer régulierement la composition de leau en toute sécurité pour la vie dans l'aquarium. Il fait toutes les mesures actuellement à la main, ce qui prends beaucoup de temps (et d'argent car chaque mesure consomme du produit).
+Avoir un appareil qui permet de mesurer régulièrement la composition de l'eau en toute sécurité pour la flore et la faune marine. Le client doit faire toutes les mesures actuellement à la main, ce qui prends beaucoup de temps (et d'argent car chaque mesure consomme du produit).
 
 3. Solution imaginée avec le client
-Fabriquer une sonde gérée par un microcontroller pour mesurer la composition de l'eau.
-
-[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]
-
+Fabriquer une sonde gérée par un microcontroleur pour mesurer la composition de l'eau.
+# Circuit électronique plus a jour
+![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ab20cd24-116f-42d5-9d3c-6dc85551f7e8)
 4. Objectif / valeur ajoutée du projet pour le client
 
 Gagner du temps et de l'argent.
