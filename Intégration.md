@@ -16,9 +16,10 @@ Au fur et à mesure de l'avancement du projet, on s'est rendu compte que ce n'é
 
 
 ## [Problèmes rencontrés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Problèmes-rencontrés)
-![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/3b60dc3a-ea12-4c6f-8de8-b786c6c7d0f5)
 
 [Document avec plusieurs problèmes expliqués](https://docs.google.com/document/d/1WZ1pL-XAhpqG0JJ_tg6a7hokj7bO9IhJm1mDZTas31w/edit?usp=sharing)
+
+![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/3b60dc3a-ea12-4c6f-8de8-b786c6c7d0f5)
 
 _Problème à cause de l'amplificateur opérationnel pas fait pour être à 1Mhz_
 
