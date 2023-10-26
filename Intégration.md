@@ -24,4 +24,10 @@ _Problème à cause de l'amplificateur opérationnel pas fait pour être à 1Mhz
 
 _Pas de problème à 1Khz_
 
-
+# Evolution des composant électroniques
+- Amplificateur opérationel (**AOP**) 
+  - _TL3472_ : N'est pas adapté aux hautes fréquences et réduisait la qualité du signal.
+  - _AD8092_ : AOP utilisable en hautes fréquences qui ne réduit pas la qualité du signal.
+- Résistances 
+  - _Résistances à film métalique_ : Création d'inductances parasites dans le circuit due aux hautes fréquences.
+  - _Résistances SMD hautes fréquences_ : Utilisable en hautes fréquences sans créer d'inductances.
