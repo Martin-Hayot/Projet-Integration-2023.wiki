@@ -11,6 +11,7 @@ pas de nom d'auteur, A cross-platform native runtime for web apps https://capaci
 pas de nom d'auteur, Qu'est-ce qu'Electron ?, https://www.electronjs.org/fr/docs/latest/ consulté le 21/9/2023
 
 Code Swag, Ionic Capacitor Tutorial - Ionic Build Android & Ionic Build iOS, https://www.youtube.com/watch?v=y_UUjPkxlZ0, consulté le 21/9/2023
+
 pas de nom d'auteur, Introduction to Ionic, https://ionicframework.com/docs, consulté le 24/9/2023
 
 freeCodeCamp.org Ionic & Capacitor for Building Native Mobile Apps – Full Course for Beginners, https://www.youtube.com/watch?v=K7ghUiXLef8 consulté le 24/9/2023 
