@@ -19,16 +19,16 @@ signal électrique fasse une électrolyse de l'eau.
  5. Le signal est par après réamplifier à 5V pour plus de précision lors de la mesure sur la pin A2 de l'Arduino.
  6. Mesure du signal par l'Arduino sur sa pin A3.
 
-- <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/9ba329ff-ac94-44d9-9f7a-4795747d6318" width="700">
-  - Ajout depuis le dernier circuit :
-    - La différence de potentiel aux bornes de la sonde est de 0.5V.
-- <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ec85a1e1-24de-42ed-b7ee-56fa143ddd21" width="700">
-  - Ajout depuis le dernier circuit :
-    - Ajout d'un composant (**ICL7660**) qui permet de récupérer une tension négative en sortie pour alimenter l'aop en -5V +5V.
-    - Changement du diviseur résistif par un diviseur de tension capacitif.
-- <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/cc438be8-e393-4236-9730-1ff58509d92c" width="700">
-  - Ajout depuis le dernier circuit :
-    - Changement de l'aop  (**NE5532**) par un AOP fabriqué pour fonctionner avec les hautes fréquences (**AD8092**)
+ - <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/9ba329ff-ac94-44d9-9f7a-4795747d6318" width="700">
+   - Ajout depuis le dernier circuit :
+     - La différence de potentiel aux bornes de la sonde est de 0.5V.
+ - <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ec85a1e1-24de-42ed-b7ee-56fa143ddd21" width="700">
+   - Ajout depuis le dernier circuit :
+     - Ajout d'un composant (**ICL7660**) qui permet de récupérer une tension négative en sortie pour alimenter l'aop en -5V +5V.
+     - Changement du diviseur résistif par un diviseur de tension capacitif.
+ - <img src="https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/cc438be8-e393-4236-9730-1ff58509d92c" width="700">
+   - Ajout depuis le dernier circuit :
+     - Changement de l'aop  (**NE5532**) par un AOP fabriqué pour fonctionner avec les hautes fréquences (**AD8092**)
 
 
 ## [Problèmes rencontrés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Problèmes-rencontrés)
