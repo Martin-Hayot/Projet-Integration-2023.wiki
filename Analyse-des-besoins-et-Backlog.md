@@ -45,7 +45,8 @@ Pas de sonde connue créée sur le marché actuellement.
 
 7. Objectifs long terme de ce projet
 
-[S'il y en a, quid du suivi, de la maintenance, du coût ?]
+Démmarage d'une entreprise a la fin du projet.
+Coût de la sonde s'élevant a environ 50€ de composant et circuit intégré.
 
 # Intégration
 
