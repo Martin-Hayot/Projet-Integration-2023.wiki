@@ -1,7 +1,7 @@
 # [Description du Client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
 1. Présentation du client
 
-Olivier Lambert, travaille en tant qu'informaticien.
+Olivier Lambert possède un aquarium d'eau de mer depuis 15 ans. A possédé plusieurs aquariums d'eau douce. Papa de Samuel Lambert.
 
 # [Contacts avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
 1. Organisation des interactions avec le client
