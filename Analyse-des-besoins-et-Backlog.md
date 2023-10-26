@@ -11,7 +11,10 @@ Olivier Lambert, travaille en tant qu'informaticien.
 
 | Date | Eléments discutés | Feedback du client |
 |--- | --- | --- | 
-| 27/09 | Mise en place | Avancement dans les temps
+| 27/09 | Mise en place | Avancement dans les temps |
+| 5/10 | Composant électronique | Très bien |
+| 10/10 | Schémas et programmes | Avancement dans le temps correct |
+| 20/10 | Schémas et achat par le client de composants de meilleure qualité | Avance correcte | 
 
 # Description du Projet
 1. Contexte
