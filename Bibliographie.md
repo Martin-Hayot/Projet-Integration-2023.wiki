@@ -22,6 +22,8 @@ Si URL :
 
 * Zero Point Lab, Voltage Divider Calculator, https://ohmslawcalculator.com/voltage-divider-calculator consulté le 26/10/2023
 
+* All Datasheet, NE5532P Datasheet, https://pdf1.alldatasheet.com/datasheet-pdf/download/27248/TI/NE5532P.html consulté le 19/09/2023
+
 Si document publié :
 
 - Auteur, titre, date de publication, éditeur, collection, #page
