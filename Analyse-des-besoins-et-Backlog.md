@@ -29,9 +29,10 @@ Fabriquer une sonde gérée par un microcontroleur pour mesurer la composition d
 
 **Circuit électronique (20/09)**
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ab20cd24-116f-42d5-9d3c-6dc85551f7e8)
+
 4. Objectif / valeur ajoutée du projet pour le client
 
-Gagner du temps et de l'argent.
+Avoir une appilcation mobile (Android et IOS) et un site web. Gagner du temps et de l'argent. Démarrer une entreprise pour la vente de ce poduit.
 
 5. Contraintes
 
