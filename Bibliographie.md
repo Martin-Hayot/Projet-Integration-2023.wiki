@@ -20,6 +20,7 @@ Si URL :
 
 * Traversy Media, Automatic Deployment With Github Actions, https://www.youtube.com/watch?v=X3F3El_yvFg consulté le 19/10/2023
 
+* Zero Point Lab, Voltage Divider Calculator, https://ohmslawcalculator.com/voltage-divider-calculator consulté le 26/10/2023
 
 Si document publié :
 
