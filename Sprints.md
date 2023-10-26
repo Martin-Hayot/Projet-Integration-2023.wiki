@@ -59,10 +59,11 @@ Le mercredi à 14h nous feront une réunion pour voir l'état d'avancement et pr
 
 ## Sprint restrospective (Basil)
 
-nous avons remarqué que l'un des problèmes de notre organisation est le manque de description des US ainsi que leur mauvaise gestion vis à vis de le leur validation. 
-La communication aussi est parfois bancale, nous devons systématiquement communiqué chaque actions que nous faisons sur le code ainsi que chaque modification sur le code d'une autre personne.
-Cette communication se fera via discord par des messages privés mais aussi grâce aux réunions que nous faisons chaque semaines le dimanche et le mercredi.
-Nous revoyons aussi les erreurs et incompréhensions des choix pris et du code qui a été implémenté, il faut bien que tout le monde soit au courant de ce que chacun a fait et de ce que chacun fera pour éviter des incompréhension au niveau du code et pour comprendre la direction que va prendre la suite du projet. Les professeurs avaient néanmoins l'air enthousiastes par rapport au projet d'un point de vu technique.
+nous avons remarqué que l'un des problèmes de notre organisation est le manque de description des US ainsi que leur mauvaise gestion vis à vis de le leur validation.  
+La communication aussi est parfois bancale, nous devons systématiquement communiqué chaque actions que nous faisons sur le code ainsi que chaque modification sur le code d'une autre personne.  
+Cette communication se fera via discord par des messages privés mais aussi grâce aux réunions que nous faisons chaque semaines le dimanche et le mercredi.  
+Nous revoyons aussi les erreurs et incompréhensions des choix pris et du code qui a été implémenté, il faut bien que tout le monde soit au courant de ce que chacun a fait et de ce que chacun fera pour éviter des incompréhension au niveau du code et pour comprendre la direction que va prendre la suite du projet.  
+Les professeurs avaient néanmoins l'air enthousiastes par rapport au projet d'un point de vu technique.
 
 # Sprint 3
 
