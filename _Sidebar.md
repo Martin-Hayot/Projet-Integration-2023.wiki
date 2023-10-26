@@ -1,6 +1,6 @@
 
 # [Table des matières](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/)
-0. [Infos de base et liens](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Groupe-et-Sujet)
+- [Infos de base et liens](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Groupe-et-Sujet)
 [Analyse des besoins et Backlog](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog)
   - [Description du client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
   - [Contacts avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
