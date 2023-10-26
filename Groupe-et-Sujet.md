@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 -- | -- | -- | --
 Martin Hayot | Martin-Hayot | [Lien US] | [Lien US]
-Samuel Lambert | Samaze123 | [Lien US] | [Lien US]
+Samuel Lambert | Samaze123 | [Lien US] | [US 8](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=42020141)
 Jarod Boulanger-Flémal | JarodEphec | [Lien US] | [Lien US]
 Basil Huwart | bahuwart | [Lien US] | [Lien US]
 Serge KOUVAHE | kouvahe81|[Lien US]
