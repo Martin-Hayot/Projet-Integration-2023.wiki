@@ -68,6 +68,8 @@ Tant le site web que l'application native dépend des informations fournies par 
 * Techinicien : Une personne qui traville directement sur la sonde et ses composants.
 
 ## Epics et US
+
+**[https://github.com/users/Martin-Hayot/projects/2/views/1](Pour Description voir backlog)**
 * Fonctionnalité générique a un site web
   * En tant qu’utilisateur, je souhaite être accueilli sur une page d'accueil afin d’être présenté l’utilisation du projet.
   * En tant qu’utilisateur, je souhaite avoir une barre de navigation afin de rendre la navigation du site plus facile.
