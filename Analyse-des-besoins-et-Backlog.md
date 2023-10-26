@@ -25,7 +25,9 @@ Avoir un appareil qui permet de mesurer régulièrement la composition de l'eau 
 
 3. Solution imaginée avec le client
 Fabriquer une sonde gérée par un microcontroleur pour mesurer la composition de l'eau.
-# Circuit électronique plus a jour
+
+
+**Circuit électronique (20/09)**
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ab20cd24-116f-42d5-9d3c-6dc85551f7e8)
 4. Objectif / valeur ajoutée du projet pour le client
 
