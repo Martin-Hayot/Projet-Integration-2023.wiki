@@ -17,6 +17,7 @@
 - [Intégration](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration)
   - [Schémas Logiques](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#sonde-aquarium)
   - [Problèmes rencontrés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Problèmes-rencontrés)
+  - [Evolution des composant électroniques](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#evolution-des-composant-électroniques)
 - [Technologies](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Technologies)
 - [Collaboration, implémentation, outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils)
   - [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Organisation-du-groupe)
