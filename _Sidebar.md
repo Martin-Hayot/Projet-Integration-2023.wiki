@@ -25,6 +25,8 @@
   - [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implementation-Outils#Qualité-du-code)
 - [Sprints](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Sprints)
   - [Sprint 1](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Sprints#sprint-1)
+  - [Sprint 2](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Sprints#sprint-2)
+  - [Sprint 3](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Sprints#sprint-3)
 - [US personnelles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles)
 - [Testing](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing)
   - [Présentation globale des tests](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Testing#Présentation-globale-des-tests)
