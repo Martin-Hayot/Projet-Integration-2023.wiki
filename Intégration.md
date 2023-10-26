@@ -1,6 +1,10 @@
 # [Compétences](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Conpétences)
 * Electronique
 * Sécurité
+* Développement
+* Gestion de projet 
+* Gestion de données
+* Réseau
 
 
 # Sonde aquarium
