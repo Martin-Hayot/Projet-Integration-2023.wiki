@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personelle
 -- | -- | --
-Martin Hayot | Martin-Hayot | [Lien US]
+Martin Hayot | Martin-Hayot | [US 7](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=42738463)
 Samuel Lambert | Samaze123 | [US 8](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=42020141)
 Jarod Boulanger-Flémal | JarodEphec | [US 6](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)
 Basil Huwart | bahuwart | [Lien US]
