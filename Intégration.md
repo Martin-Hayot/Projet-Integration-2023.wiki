@@ -18,6 +18,8 @@ Au fur et à mesure de l'avancement du projet, on s'est rendu compte que ce n'é
 ## [Problèmes rencontrés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Problèmes-rencontrés)
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/3b60dc3a-ea12-4c6f-8de8-b786c6c7d0f5)
 
+[Document avec plusieurs problèmes expliqués](https://docs.google.com/document/d/1WZ1pL-XAhpqG0JJ_tg6a7hokj7bO9IhJm1mDZTas31w/edit?usp=sharing)
+
 _Problème à cause de l'amplificateur opérationnel pas fait pour être à 1Mhz_
 
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/a2e6674f-86d2-480c-b1d9-0a5350261114)
@@ -28,7 +30,8 @@ _Pas de problème à 1Khz_
 - Microcontroleur
   - Aduino Nano : Pas de puce WIFI
 - Amplificateur opérationel (**AOP**) 
-  - _TL3472_ : N'est pas adapté aux hautes fréquences et réduisait la qualité du signal.
+  - _NE5532P_ : N'est pas adapté aux hautes fréquences et réduisait la qualité du signal.
+  - _TL3472_ : Malgré la documentation, n'arrive pas a suivre à de aussi hautes fréquences.
   - _AD8092_ : AOP utilisable en hautes fréquences qui ne réduit pas la qualité du signal.
 - Résistances 
   - _Résistances à film métalique_ : Création d'inductances parasites dans le circuit due aux hautes fréquences.
