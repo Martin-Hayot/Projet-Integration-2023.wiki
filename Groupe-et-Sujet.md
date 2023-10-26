@@ -2,11 +2,11 @@
 ## [Membres du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#membres-du-groupe)
 
 
-Nom | Pseudo Github | US personelle implémentée
+Nom | Pseudo Github | US personelle
 -- | -- | --
 Martin Hayot | Martin-Hayot | [Lien US]
 Samuel Lambert | Samaze123 | [US 8](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=42020141)
-Jarod Boulanger-Flémal | JarodEphec | [Lien US]
+Jarod Boulanger-Flémal | JarodEphec | [US 6](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)
 Basil Huwart | bahuwart | [Lien US]
 Serge KOUVAHE | kouvahe81| [Lien US]
 ## [Description du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki#description-du-projet)
