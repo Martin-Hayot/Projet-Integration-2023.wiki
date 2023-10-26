@@ -9,12 +9,14 @@
 # Sonde aquarium
 ## [Schémas logiques](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Schémas-logiques)
 Au début du projet, on comptais partir sur le schéma si dessous : 
-![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/9ba329ff-ac94-44d9-9f7a-4795747d6318)
+- ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/32fdd49c-7978-4137-8881-289d3e887f29)
 
-### Explication du schéma
 - Sur la pin D3 de l'Arduino, il y a le signal carré qui sort. Il passe dans un diviseur de tension qui réduit le signal carré qui était de 5V à un signal carré de 1V. On divise le signal à 1V pour éviter que le signal électrique fasse une électrolyse de l'eau. Il passe dans un suiveur de tension créé avec un amplificateur opérationel. Le signal carré passe ensuite dans la sonde, qui est par après réamplifier a 5V pour plus de précision lors de la mesure sur la pin A2 de l'Arduino.
 
-Au fur et à mesure de l'avancement du projet, on s'est rendu compte que ce n'étais pas la bonne solution. Voici les différentes parties du nouveau circuit : 
+- ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/9ba329ff-ac94-44d9-9f7a-4795747d6318)
+
+  - Ajout depuis le dernier circuit :
+    - La différence de potentiel aux bornes de la sonde est de 0.5V.
 
 ## [Problèmes rencontrés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Intégration#Problèmes-rencontrés)
 
