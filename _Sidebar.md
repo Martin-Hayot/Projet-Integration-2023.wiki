@@ -32,8 +32,6 @@
 - [18-Résumé personels](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/18-Résumé-personels)
 - [19-US personelles + vidéo](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo)
 - [20-Vidéo et screenshot du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/20-Vidéo-et-screenshot-du-projet)
-
-- [Infos de base et liens](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Groupe-et-Sujet)
 - [Analyse des besoins et Backlog](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog)
   - [Description du client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
   - [Contacts avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
