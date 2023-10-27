@@ -24,6 +24,8 @@ Si URL :
 
 * All Datasheet, NE5532P Datasheet, https://pdf1.alldatasheet.com/datasheet-pdf/download/27248/TI/NE5532P.html consulté le 19/09/2023
 
+* Digikey, Resistor Color Code Calculator, https://www.digikey.be/en/resources/conversion-calculators/conversion-calculator-resistor-color-code consulté le 27/10/2023
+
 Si document publié :
 
 - Auteur, titre, date de publication, éditeur, collection, #page
