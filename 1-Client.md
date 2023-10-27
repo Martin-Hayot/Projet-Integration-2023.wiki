@@ -1,11 +1,11 @@
-# [Description du Client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Client#Description-du-client)
+# [Description du Client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Description-du-client)
 1. Présentation du client
 
 Olivier Lambert possède un aquarium d'eau de mer depuis 15 ans. A possédé plusieurs aquariums d'eau douce. Papa de Samuel Lambert.
 
-# [Description des utilisateurs cibles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Client#Description-des-utilisateurs-cibles)
+# [Description des utilisateurs cibles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Description-des-utilisateurs-cibles)
 
-# [Réunions avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Client#Réunions-avec-le-client)
+# [Réunions avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Réunions-avec-le-client)
 1. Organisation des interactions avec le client
 2. Compte-rendu de tous les contacts avec le client
 
