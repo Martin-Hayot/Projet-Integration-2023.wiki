@@ -33,11 +33,7 @@
 - [19-US personelles + vidéo](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo)
 - [20-Vidéo et screenshot du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/20-Vidéo-et-screenshot-du-projet)
 
-- [Analyse technique: Architecture et Backend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend)
-  - [Architecture](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Architecture)
-  - [Backend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Backend)
-  - [Base de données](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Architecture-et-Backend#Base-de-donnees)
-- [Analyse technique: Frontend](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Frontend)
+
 - [Analyse technique: API](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/API)
 - [Collaboration, implémentation, outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils)
   - [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Organisation-du-groupe)
