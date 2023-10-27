@@ -4,7 +4,7 @@
 - [1-Client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client)
   - [Description du client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Description-du-client)
   - [Description des utilisateurs cibles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Description-des-utilisateurs-cibles)
-  - [Réunions avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Réunions-avec-client)
+  - [Réunions avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Réunions-avec-le-client)
 - [2-Projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/2-Projet)
 - [3-Backlog](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/3-Backlog)
 - [4-Intégration](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/4-Intégration)
