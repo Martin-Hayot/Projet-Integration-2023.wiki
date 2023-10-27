@@ -44,7 +44,6 @@
   - [Ambiance dans le groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Ambiance-dans-le-groupe)
   - [Outils utilisés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Outils-utilises)
   - [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Qualité-du-code)
-- [US personnelles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles)
 
 - [Bilan du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet)
   - [Bilan de la web app réalisée](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Bilan-de-la-web-app-réalisée)
