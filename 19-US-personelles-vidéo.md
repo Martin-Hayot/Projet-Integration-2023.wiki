@@ -1,8 +1,8 @@
- # [Bilan des implémentations individuelles d'US](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#Bilan-des-implémentations-individuelles-dus)
+ # [Bilan des implémentations individuelles d'US](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#Bilan-des-implémentations-individuelles-dus)
 
-## [US perso étudiant 1 [nom étud. 1]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#us-perso-étudiant-1-nom-étud-1)
+## [US perso étudiant 1 [nom étud. 1]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-1-nom-étud-1)
 
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#1-analyse-de-la-us-individuelle)
+### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle)
 - [lien vers la description de la US](https://url_to_fill/)
 - [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
@@ -12,7 +12,7 @@
 
 - mettre le lien vers sa US personnelle
 - mettre le lien vers le fichier de checklist déposé sur Teams, rempli par un autre étudiant qui a vérifié et validé la bonne rédaction complète de la US)]
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#2-présentation-de-la-us-individuelle)
+### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle)
 - [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 
 [Pour chaque étudiant, le lien vers sa vidéo déposée sur Teams qui présente sa US personnelle. L'étudiant dépose sur Teams une vidéo de présentation de sa US personnelle et fourni le lien dans le wiki. Ce peut être une vidéo très simple, enregistrée comme une réunion Teams par exemple. La vidéo ne doit pas dépasser 10 min.
@@ -26,38 +26,38 @@ Cette vidéo doit contenir :
 - v. Expliquer techniquement comment votre US fonctionne, si besoin avec des schémas, par exemple pour une fonctionnalité web : montrer le code du frontend intéressant, comment les actions sont gérées, comment l'information arrive au backend, comment le backend traite, comment la DB est utilisée, comment l'information revient, comment elle est traitée en front end pour mettre à jour, les api utilisées, la logique, etc...
 - vi. Expliquer ce que vous avez réalisé pour le testing de votre fonctionnalité. (test par un autre membre du groupe pour valider, mais surtout avec les outils pour automatiser les tests, ainsi que l'avis du client.) ]
 
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#3-bilan)
+### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo-vidéo#3-bilan)
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## [US perso étudiant 2 [nom étud. 2]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#us-perso-étudiant-2-nom-étud-2)
+## [US perso étudiant 2 [nom étud. 2]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-2-nom-étud-2)
 
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#1-analyse-de-la-us-individuelle-1)
+### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle-1)
 - [lien vers la description de la US](https://url_to_fill/)
 - [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#2-présentation-de-la-us-individuelle-1)
+### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle-1)
 - [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#3-bilan-1)
+### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-1)
 
-## [US perso étudiant 3 [nom étud. 3]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#us-perso-étudiant-3-nom-étud-3)
+## [US perso étudiant 3 [nom étud. 3]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-3-nom-étud-3)
 
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#1-analyse-de-la-us-individuelle-2)
+### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle-2)
 - [lien vers la description de la US](https://url_to_fill/)
 - [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#2-présentation-de-la-us-individuelle-2)
+### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle-2)
 - [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#3-bilan-2)
+### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-2)
 
-## [US perso étudiant 4 [nom étud. 4]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#us-perso-étudiant-4-nom-étud-4)
+## [US perso étudiant 4 [nom étud. 4]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-4-nom-étud-4)
 
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#1-analyse-de-la-us-individuelle-3)
+### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle-3)
 - [lien vers la description de la US](https://url_to_fill/)
 - [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#2-présentation-de-la-us-individuelle-3)
+### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle-3)
 - [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles#3-bilan-3)
+### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-3)
