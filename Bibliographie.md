@@ -26,6 +26,12 @@ Si URL :
 
 * Digikey, Resistor Color Code Calculator, https://www.digikey.be/en/resources/conversion-calculators/conversion-calculator-resistor-color-code consulté le 27/10/2023
 
+* Arrow, Top 10 Fundamental Op Amp Circuits, https://www.arrow.com/en/research-and-events/articles/fundamentals-of-op-amp-circuits consulté le 27/10/2023
+
+* Circuit Digest, Op Amp Gain Calculator, https://circuitdigest.com/calculators/op-amp-gain-calculator consulté le 27/10/2023
+
+* Farnell, Op-Amp Voltage and Gain Calculator, https://be.farnell.com/en-BE/op-amp-gain-calculator consulté le 27/10/2023
+
 Si document publié :
 
 - Auteur, titre, date de publication, éditeur, collection, #page
