@@ -32,5 +32,3 @@
 - [18-Résumé personels](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/18-Résumé-personels)
 - [19-US personelles + vidéo](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo)
 - [20-Vidéo et screenshot du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/20-Vidéo-et-screenshot-du-projet)
-
-- [Bibliographie](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bibliographie)
