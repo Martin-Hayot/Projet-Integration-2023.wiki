@@ -33,18 +33,4 @@
 - [19-US personelles + vidéo](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo)
 - [20-Vidéo et screenshot du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/20-Vidéo-et-screenshot-du-projet)
 
-
-- [Collaboration, implémentation, outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils)
-  - [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Organisation-du-groupe)
-  - [Ambiance dans le groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Ambiance-dans-le-groupe)
-  - [Outils utilisés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Outils-utilises)
-  - [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Qualité-du-code)
-
-- [Bilan du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet)
-  - [Bilan de la web app réalisée](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Bilan-de-la-web-app-réalisée)
-  - [Points forts du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Points-forts-du-projet)
-  - [Bilan de la Collaboration](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Bilan-de-la-Collaboration)
-  - [Temps consacré au projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Temps-consacré-au-projet)
-  - [Bilan global de la réalisation](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Bilan-global-de-la-réalisation)
-  - [Bilans individuels](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Bilans-individuels)
 - [Bibliographie](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bibliographie)
