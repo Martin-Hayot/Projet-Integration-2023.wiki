@@ -46,13 +46,6 @@
   - [Qualité du code](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Qualité-du-code)
 - [US personnelles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/US-personelles)
 
-- [Déploiement et Sécurisation](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation)
-  - [Choix du serveur](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#choix-du-serveur-dhébergement)
-  - [Technique de déploiement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Technique-de-déploiement)
-  - [Analyse de la sécurité](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Analyse-de-la-sécurité)
-  - [Validation de la sécurité](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Validation-de-la-sécurité)
-  - [Cadre légal](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Cadre-légal)
-  - [Bilan de la sécurisation](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#Bilan-de-la-sécurisation)
 - [Bilan du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet)
   - [Bilan de la web app réalisée](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Bilan-de-la-web-app-réalisée)
   - [Points forts du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Bilan-du-projet#Points-forts-du-projet)
