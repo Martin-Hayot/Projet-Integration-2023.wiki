@@ -23,3 +23,6 @@ Classez ces menaces en fonction du risque.]
 
 ## [Validation de la sécurité](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/10-Sécurité#validation-de-la-sécurité)
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application? Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ]
+
+### [Bilan de la sécurisation](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#bilan-de-la-sécurisation)
+[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
