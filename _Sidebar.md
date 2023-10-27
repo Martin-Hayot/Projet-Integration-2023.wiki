@@ -34,7 +34,6 @@
 - [20-Vidéo et screenshot du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/20-Vidéo-et-screenshot-du-projet)
 
 
-- [Analyse technique: API](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/API)
 - [Collaboration, implémentation, outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils)
   - [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Organisation-du-groupe)
   - [Ambiance dans le groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Collaboration-Implémentation-Outils#Ambiance-dans-le-groupe)
