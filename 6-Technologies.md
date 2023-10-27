@@ -1,3 +1,10 @@
+## [Technologies choisies](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/6-Technologies#technologies-choisies)
+- Backend : Node js/ Express js
+- Frontend : React / Capacitor js / Ionic
+- db : Mongo DB
+- gestionnaire de temps : Clockify
+- gestionnaire de tâches : Github Projects
+
 # [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/6-Technologies#Organisation-du-groupe)
 [Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]
 
