@@ -32,6 +32,8 @@ Si URL :
 
 * Farnell, Op-Amp Voltage and Gain Calculator, https://be.farnell.com/en-BE/op-amp-gain-calculator consulté le 27/10/2023
 
+* DigChip.com, W1015-P-102 Datasheet, https://www.digchip.com/datasheets/parts/datasheet/1064/W1015-P-102-pdf.php
+
 Si document publié :
 
 - Auteur, titre, date de publication, éditeur, collection, #page
