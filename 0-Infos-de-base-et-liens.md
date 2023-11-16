@@ -9,8 +9,6 @@ Samuel Lambert | Samaze123 | [US 8](https://github.com/users/Martin-Hayot/projec
 Jarod Boulanger-Flémal | JarodEphec | [US 6](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)
 Basil Huwart | bahuwart | [US 19](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=43659327)
 Serge KOUVAHE | kouvahe81| [US 13] 
-
-
 [US 18](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=39939875)
 ## [Description du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/0-Infos-de-base-et-liens#description-du-projet)
 
