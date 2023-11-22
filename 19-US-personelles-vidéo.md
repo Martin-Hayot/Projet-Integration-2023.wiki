@@ -3,7 +3,7 @@
 ## [US perso étudiant 1 [Samuel Lambert]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-1-Samuel-Lambert)
 
 ### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle)
-- [lien vers la description de la US](https://url_to_fill/)
+- [lien vers la description de la US](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=42020141)
 - [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
 [Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]
