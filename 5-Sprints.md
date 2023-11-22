@@ -77,3 +77,16 @@ Nous allons ajouter dans le github Project l'analyse authentification et l'archi
 * Serge va faire le dashboard
 * Martin va aussi faire son US perso
 * Basil va un bouton de lancement de la sonde
+
+## Sprint Retrospective (Samuel)
+
+Nous avons fait le sprint rétrospective à 11h le 12/11/23 et elle a duré 1H30.
+
+Jarod a proposé de commencé par parler de comment c'était passé le jours avant la sprint review. Martin a review la pull request de Serge et Il a trouvé que Martin était un peu aller trop fort dans les commentaires. Nous avons conclu que les commentaires sont nécessaire mais qu'il faut aussi avancer pour conclure le projet dans les temps. 
+
+Nous avons fait part à Basil qu'il manquait d'implication dans le projet et que le travail fournit pourrait être plus grands pour le bien du projet.
+Martin à proposer son aide a Samuel pour que le côté éléctronique avance plus rapidement.
+
+Conclusion : 
+
+le projet suit son cours, l'électronique reste très compliqué et nous avons décidé de consacrer plus de temps à l'équipe sur ce plan là.
