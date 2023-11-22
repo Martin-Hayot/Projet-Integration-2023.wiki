@@ -1,6 +1,6 @@
  # [Bilan des implémentations individuelles d'US](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#Bilan-des-implémentations-individuelles-dus)
 
-## [US perso étudiant 1 [nom étud. 1]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-1-nom-étud-1)
+## [US perso étudiant 1 [Samuel Lambert]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-1-Samuel-Lambert)
 
 ### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle)
 - [lien vers la description de la US](https://url_to_fill/)
