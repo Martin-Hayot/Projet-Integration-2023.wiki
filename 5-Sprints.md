@@ -131,6 +131,8 @@ Planning du sprint :
 
 ## Sprint Retrospective (Jarod)
 
+A eu lieu le 23/11/23 à 10h30 et a duré 45 minutes.
+
 Pour ce sprint rétrospective, nous avons commencé par parler des problèmes du projet, le temps de passe les US dans les pulls requests est assez élevé. Ceci s’explique par notre emploi du temps assez différent pour chaque membre du groupe, certaine personne sont disponibles pour faire une review au moment où l’autre personne est occupé par son emploi du temps. Une autre explication est le manque de réactivité de certain membre du groupe.
 
 Nous nous sommes donc dits qu’un ordre de merge pour les pulls requests serait la meilleure solution contre les pulls requests qui reste ouvert pendant énormément de temps.
