@@ -128,3 +128,15 @@ Planning du sprint :
   - vélocité: 10
 
 ### Vélocité Total : 200
+
+## Sprint Retrospective (Jarod)
+
+Pour ce sprint rétrospective, nous avons commencé par parler des problèmes du projet, le temps de passe les US dans les pulls requests est assez élevé. Ceci s’explique par notre emploi du temps assez différent pour chaque membre du groupe, certaine personne sont disponibles pour faire une review au moment où l’autre personne est occupé par son emploi du temps. Une autre explication est le manque de réactivité de certain membre du groupe.
+
+Nous nous sommes donc dits qu’un ordre de merge pour les pulls requests serait la meilleure solution contre les pulls requests qui reste ouvert pendant énormément de temps.
+
+Nous avons aussi débattu par apport au schéma de la DB, qui reste assez flou pour certain membre, la raison est que notre projet fonctionne en parallèle avec le développement de la sonde et que donc, nous n'avons pas encore de données réelles et concrètes dans notre DB.
+
+Nous sommes aussi revenus sur le souci que nous avons eu avec une pull request qui a écrasé du code précédent, nous avons donc dû la revert, ce qui a créé des soucis. Nous avons donc débattu sur comment, à l’avenir, faire en sorte de ne plus avoir ce problème (qui a été résolu depuis).
+
+Pour ce qui est des bonnes choses, la communication entre le groupe est bien mieux qu’avant, même si encore loin d’être parfaites.
