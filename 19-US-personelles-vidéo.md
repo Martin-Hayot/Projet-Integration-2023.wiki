@@ -40,14 +40,14 @@ Cette vidéo doit contenir :
 
 ### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-1)
 
-## [US perso étudiant 3 [nom étud. 3]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-3-nom-étud-3)
+## [US perso étudiant 3 [Jarod]](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)
 
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle-2)
-- [lien vers la description de la US](https://url_to_fill/)
+### [1. Analyse de la US individuelle](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)
+- [lien vers la description de la US](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)
 - [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
 
 ### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle-2)
-- [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
+- [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/s/Projetdintgrationtudiants2023-G3-SondeAquarium/ERlQG4m-XplFsqFsKjlv7g8BFl9A4cRjLowsKWh7SZ34ig?e=awtfXI)
 
 ### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-2)
 
