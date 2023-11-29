@@ -95,6 +95,8 @@ le projet suit son cours, l'électronique reste très compliqué et nous avons d
 
 Nous avons mis en place le systeme de point lors du sprint 3. Nous avons donc noté nos US en fonction du temps que nous pensions qu’elles prendraient. Avec toutes les US que nous avons prises, nous arrivions un total de points qui dépasse les 300, ceci s’explique par la surévaluation de certaine tache et d’une tache qui prendra un temps incalculable par le système de point, la réalisation de la sonde par Samuel. En outre, nous avons aussi remarqué, que beaucoup de nos tâches étaient sous-évaluées, ce qui nous a conduit à reporter énormément de nos au prochain sprint, la raison est que nous nous attendions pas que le système de pull request nous demanderait au tant de temps dans la réalisation d’une US (corrections de code, ajout de fonctionnalité et refactoring).
 
+# Sprint 4
+
 ## Sprint Planning (Martin) : 
 
 A eu lieu le 12/11/23.
