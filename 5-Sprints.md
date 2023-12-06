@@ -174,16 +174,15 @@ vélocité : 25
 
 
 **Serge**:
-
-- US07: Terminer sa pull request sur le signup.
-- US15: Terminer cet us.
-- US18: Corriger la US perso en tenant en compte les remarques des profs
+* - US07: Terminer sa pull request sur le signup.
+* - US15: Terminer cet us.
+* - US18: Corriger la US perso en tenant en compte les remarques des profs
 
 vélocité : 50
 
 
 **Basil**:
-- US18: Corriger et terminer sa US perso en tenant en compte les remarques des profs
-- vélocité: 10
+* - US18: Corriger et terminer sa US perso en tenant en compte les remarques des profs
+vélocité: 10
 
 **Vélocité Total : 200**
