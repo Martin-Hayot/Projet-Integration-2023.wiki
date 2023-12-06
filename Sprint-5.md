@@ -1,8 +1,14 @@
 Sprint 5
+
+
 Sprint Planning (Serge) :
+
+
 A eu lieu le 23/11/23.
 
+
 Planning du sprint :
+
 
 Samuel :
 US17: Modifier et terminer la pull request de l'us 17 suite à des reviews
