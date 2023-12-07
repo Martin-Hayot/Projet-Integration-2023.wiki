@@ -165,7 +165,7 @@ velocité : 70
 - US20: Terminer sa US Perso sur la connexion de la sonde par wifi.
 - US14bis: Rajouter à l'US14 la protection des routes du coté client.
 
-vélocité: 45
+vélocité: 75
 
 
 **Jarod**:
