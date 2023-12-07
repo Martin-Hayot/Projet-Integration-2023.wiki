@@ -112,7 +112,7 @@ Planning du sprint :
   - US16: Terminer la page de profil.
   - US20: Terminer sa US Perso sur la connexion de la sonde par wifi.
   - US14bis: Rajouter à l'US14 la protection des routes du coté client.
-  - vélocité: 45
+  - vélocité: 75
 - Jarod : 
   - US11: Modifier et terminer la pull request de l'us 11 suite à des reviews
   - US12: Terminer sa US Perso
