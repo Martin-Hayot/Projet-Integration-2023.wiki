@@ -5,7 +5,7 @@ Olivier Lambert possède un aquarium d'eau de mer depuis 15 ans. A possédé plu
 
 # [Description des utilisateurs cibles](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Description-des-utilisateurs-cibles)
 
-Les utilisateurs cibles sont les personnes qui cherchent à prendre soin de leurs poissons d'eau de mer en cherchant une solution qui leur permettent de voir le taux de concentration des éléments chimique de leurs aquariums de manière simple, connecté et automatique.
+Les utilisateurs cibles sont les personnes qui cherchent à prendre soin de leurs poissons d'eau de mer en utilisant une solution qui leur permettent de voir le taux de concentration des éléments chimique de leurs aquariums de manière simple, connecté et automatique.
 
 # [Réunions avec le client](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/1-Client#Réunions-avec-le-client)
 1. Organisation des interactions avec le client
