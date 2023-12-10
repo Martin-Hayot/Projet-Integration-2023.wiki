@@ -14,7 +14,7 @@ Serge KOUVAHE | kouvahe81|[US 18](https://github.com/users/Martin-Hayot/projects
 Créer une sonde qui, à l'aide de courant alternatif, permet de mesurer plusieurs élément au sein de l'eau. Le client est le papa de Samuel Lambert qui possède un aquarium d'eau de mer. La mesure manuelle de tout les éléments dans l'eau de mer prends beaucoup de temps et d'argent.
 
 ## [Site du projet](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/0-Infos-de-base-et-liens#site-du-projet)
-[Accès au site du projet](https:g-sonde.online)
+[Accès au site du projet](https://g-sonde.online)
 
 ## [Liens vers les outils](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/0-Infos-de-base-et-liens#liens-vers-les-outils)
 - [Gestionnaire de tâches](https://github.com/users/Martin-Hayot/projects/2/views/1)
