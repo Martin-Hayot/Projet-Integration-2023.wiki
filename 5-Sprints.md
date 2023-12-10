@@ -129,6 +129,10 @@ Planning du sprint :
 
 ### Vélocité Total : 200
 
+## Sprint Review (Jarod)
+
+Lors de cette sprint review, nous avons surtout présenté nos User Stories personnelles. Les remarques se sont portées sur l'US de Basil, où il a été rappelé que l'esthétique est parfois aussi importante que le fonctionnel (boutons non alignés). Une autre remarque a été faite sur l'US personnel de Serge, où les fonctionnalités semblaient floues.
+
 ## Sprint Retrospective (Jarod)
 
 A eu lieu le 23/11/23 à 10h30 et a duré 45 minutes.
