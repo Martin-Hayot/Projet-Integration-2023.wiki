@@ -177,7 +177,7 @@ vélocité: 75
 tache technique : faire un fichier de config pour transformer les routes et autre en fonction de l'environnement.
 - Déploiement continue du site.
 
-vélocité : 25
+vélocité : 40
 
 
 **Serge**:
