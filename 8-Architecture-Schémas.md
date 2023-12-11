@@ -1,6 +1,19 @@
 # Architecture du projet
 ![Architecture](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/0a3c79a1-d354-457b-b604-59f2ae0f0adf)
 
+[Schéma représentant l'architecture de l'application Web]
+
+[Explication textuelle du schéma]
+
+[ Toute information technique utile au projet.]
+
+[ Pour rappel :
+
+- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent. Le schéma est clair et légendé.
+- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent.
+- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.
+]
+
 # Diagrammes DB
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/649a2b61-ae79-41f0-aa6a-49b993434240)
 
