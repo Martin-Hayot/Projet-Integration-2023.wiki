@@ -41,7 +41,7 @@ Elle a eu lieu le **jeudi 05/10/2023 au environ de 13h**. Tous les membres de l'
 
 ## Sprint Planning Meeting (Martin)
 
-**Le 08/10/2023 à 11h a débuté la réunion pour le 2 sprints. **
+**Le 08/10/2023 à 11h a débuté la réunion pour le 2 sprints.**
 
 La réunion à eu lien sur Discord. Etait présent tous les membre à l'exception de Basil. La réunion a duré 1h25.
 
