@@ -198,3 +198,12 @@ vélocité: 10
 ## Sprint Review (Martin)
 
 Cette review s'est plutôt bien passée. Ce qui a suscité le plus de réactions était l'User Story personnelle de Serge, où l'affichage des résultats n'a pas convaincu. Il a été reproché que les résultats affichés par l'User Story personnelle de Serge étaient limités. En effet, seuls les éléments chimiques présentant des problèmes étaient affichés. Les enseignants ont alors jugé qu'il serait plus pertinent d'afficher toutes les valeurs des éléments chimiques dans un tableau pour suivre leur évolution.
+
+## Sprint Rétrospective (Martin)
+
+Nous avons une rétrospective très courte. Mais les choses qui sont les plus importantes sont que : 
+- Serge devrait plus communiquer sur son travail en cours pour recevoir du feedback de ses pairs mais aussi du client.
+- Basil devrait mettre plus d'y siens pour le bien du projet.
+- Serge devrait plus expliquer ce qu'il ne comprends pas car à cause de cela il y a un décalage entre nous et nous ne nous comprenons pas.
+
+Nous avons finalement retenu sur ce sprint que l'on sentait la lassitude et le manque de motivation sur la fin de ce projet à cause du fait que la sonde ne fonctionne pas comme prévu et que certaine fonctionnalité ont pris du retard ou n'ont pas pût être implémenté.
