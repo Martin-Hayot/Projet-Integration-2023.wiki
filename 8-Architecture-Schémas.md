@@ -9,6 +9,10 @@
 * Quand un client veut interagir avec notre projet, il se connecte d'abord avec le `frontend` qui va lui permettre d'envoyer des requêtes au `backend` pour interagir avec la `base de données`.
 
 * Quand une sonde veut interagir avec le projet pour lire ou écrire dans la `base de données`, elle va directement passé par le `backend` pour gérer ces requêtes.
+
+# Schéma Authentification 
+![untitled](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/116266177/9e557132-bf13-421d-943b-7bd645cdabf8)
+
 # Diagrammes DB
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/3b2b86ea-7c19-4cae-8827-f744b9f5600e)
 
