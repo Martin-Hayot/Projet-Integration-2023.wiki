@@ -1,6 +1,13 @@
-## [Cadre légal](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#cadre-légal)
-### [Contraintes légales](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#contraintes-légales)
-[Présentation des contraintes légales s'appliquant à votre application]
+#GDPR
 
-### [Mise en oeuvre de ces contraintes](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Déploiement-et-Sécurisation#mise-en-oeuvre-de-ces-contraintes)
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+## Collecte de Données
+
+Nous collectons uniquement les informations strictement nécessaires à des fins d'authentification et d'identification de l'utilisateur. Conformément aux principes du GDPR, nous limitons la collecte de données au strict minimum requis pour atteindre nos objectifs.
+
+## Méthode d'Authentification
+
+Au lieu de recourir à des cookies, notre système utilise des tokens pour l'authentification. Les tokens sont des identifiants uniques qui permettent à l'utilisateur de s'authentifier de manière sécurisée sans compromettre la confidentialité de ses données.
+
+## Données Stockées
+
+Nous stockons uniquement le nom que l'utilisateur choisit de partager et son adresse e-mail. Ces informations sont essentielles pour l'utilisation du projet, l'utilisateur peut modifier ces informations à tout moment sans que nous gardions un historique de ces modifications.
