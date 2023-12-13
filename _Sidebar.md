@@ -21,8 +21,6 @@
 - [7-Méthodologie](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/7-Méthodologie)
 - [8-Architecture/Schémas](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/8-Architecture-Schémas)
 - [9-Testing](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/9-Testing)
-  - [Présentation globale des tests](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/9-Testing#Présentation-globale-des-tests)
-  - [Tests individuels](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/9-Testing#Tests-individuels)
 - [10-Sécurité](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/10-Sécurité)
 - [11-Hébergement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/11-Hébergement)
 - [12-Déploiement et DevOps](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/12-Déploiement-et-DevOps)
