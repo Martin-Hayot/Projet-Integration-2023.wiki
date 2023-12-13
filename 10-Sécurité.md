@@ -1,4 +1,8 @@
 ### [Sécurisation](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/10-Sécurité#sécurisation)
+
+## Schéma de sécurité pour l'authentification
+![untitled](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/116266177/1a265135-55c8-4e8c-b93e-4f69e6aeda3e)
+
 ## [Analyse de la sécurité](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/10-Sécurité#analyse-de-la-sécurité)
 ### [Biens à protéger](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/10-Sécurité#biens-%C3%A0-protéger)
 Les biens à protéger : 
