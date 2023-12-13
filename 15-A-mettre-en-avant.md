@@ -1,0 +1,3 @@
+# Spécificités de notre projet
+
+Notre projet se distingue principalement par la création d'une sonde électronique et son intégration à un serveur en ligne. Travailler avec des composants électroniques pour transmettre des données sur un environnement spécifique, en l'occurrence un aquarium d'eau salée, a représenté un défi considérable. Effectuer des mesures impliquant des fréquences et des ions a exigé une expertise poussée en chimie. De plus, l'interprétation de ces mesures a nécessité la mise en place d'algorithmes, nous obligeant ainsi à explorer des domaines éloignés de nos compétences en développement web.
