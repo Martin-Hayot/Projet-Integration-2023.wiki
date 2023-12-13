@@ -34,6 +34,8 @@ Si URL :
 
 * DigChip.com, W1015-P-102 Datasheet, https://www.digchip.com/datasheets/parts/datasheet/1064/W1015-P-102-pdf.php consulté le 27/10/2023
 
+* Telmo Sampaio, Auto Deploy React & Node.js with Github Actions CI/CD, https://www.youtube.com/watch?v=6-RtA6FlbgQ consulté le 12/11/2023
+
 Si document publié :
 
 - Auteur, titre, date de publication, éditeur, collection, #page
