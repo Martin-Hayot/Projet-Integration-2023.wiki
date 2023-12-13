@@ -194,3 +194,7 @@ vélocité : 50
 vélocité: 10
 
 **Vélocité Total : 245**
+
+## Sprint Review (Martin)
+
+Cette review s'est plutôt bien passée. Ce qui a suscité le plus de réactions était l'User Story personnelle de Serge, où l'affichage des résultats n'a pas convaincu. Il a été reproché que les résultats affichés par l'User Story personnelle de Serge étaient limités. En effet, seuls les éléments chimiques présentant des problèmes étaient affichés. Les enseignants ont alors jugé qu'il serait plus pertinent d'afficher toutes les valeurs des éléments chimiques dans un tableau pour suivre leur évolution.
