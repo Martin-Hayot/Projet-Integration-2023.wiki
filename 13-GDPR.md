@@ -1,4 +1,4 @@
-#GDPR
+# GDPR
 
 ## Collecte de Données
 
