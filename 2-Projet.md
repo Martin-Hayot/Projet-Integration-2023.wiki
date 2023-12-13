@@ -42,12 +42,3 @@ Le projet intègre donc les cours d'électronique pour la partie logique de la s
 
 Tant le site web que l'application native dépend des informations fournies par cette sonde pour leur bon fonctionnement.
 
-# [Conception de l'UI](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Analyse-des-besoins-et-Backlog#Conception-de-lui)
-
-1. Présentation des principes de conception UI/UX
-
-   [Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
-
-2. Design
-
-   [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]
