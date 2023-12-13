@@ -1,19 +1,14 @@
 # Architecture du projet
 ![Architecture](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/0a3c79a1-d354-457b-b604-59f2ae0f0adf)
 
-[Schéma représentant l'architecture de l'application Web]
+## Explication du schéma
+* Dans la partie `client` il y a deux entités, l'utilisateur (qu'il soit enregistrer ou pas, admin ou pas) et la sonde, la différence entre ces deux entités est que, l'utilisateur va passer par une interface utilisateur, le `frontend` pour interagir avec l'ensemble du projet alors que la sonde va directement communiquer avec le `backend`.
 
-[Explication textuelle du schéma]
+* Dans la partie `serveurs` sont représentés comment les services du projet. Le `frontend` permet au client d'interagir avec le `backend` qui permet lui-même d'interagir avec la `base de données`. Le `frontend` et `backend` se trouve physiquement sur la même machine, c'est pourquoi ils sont regroupés dans une partie `VPS OVH`.
 
-[ Toute information technique utile au projet.]
+* Quand un client veut interagir avec notre projet, il se connecte d'abord avec le `frontend` qui va lui permettre d'envoyer des requêtes au `backend` pour interagir avec la `base de données`.
 
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent. Le schéma est clair et légendé.
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent.
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.
-]
-
+* Quand une sonde veut interagir avec le projet pour lire ou écrire dans la `base de données`, elle va directement passé par le `backend` pour gérer ces requêtes.
 # Diagrammes DB
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/93136077/3b2b86ea-7c19-4cae-8827-f744b9f5600e)
 
