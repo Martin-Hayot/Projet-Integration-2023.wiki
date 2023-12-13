@@ -134,5 +134,9 @@ La structure du backend :
 * routes, contenant toutes les routes pour accéder au backend.
 * index.js permettant de lancer le backend
 * package.json contenant toutes les librairies externes qu'on utilise.
-* .env, contient tous les credentials et l'adresse du frontend pour la cors
+* .env, contient tous les credentials et l'adresse du frontend pour la cors(Cross-origin resource sharing)
 * tests, contient les tests
+
+# Configuration et hébergement
+
+Voir partie [11 Hébergement](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/11-H%C3%A9bergement) et partie [12 Déploiement et DevOps](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/12-D%C3%A9ploiement-et-DevOps).
