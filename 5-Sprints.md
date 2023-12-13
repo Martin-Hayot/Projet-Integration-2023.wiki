@@ -201,7 +201,7 @@ Cette review s'est plutôt bien passée. Ce qui a suscité le plus de réactions
 
 ## Sprint Rétrospective (Martin)
 
-Nous avons une rétrospective très courte. Mais les choses qui sont les plus importantes sont que : 
+Nous avons eu une rétrospective très courte. Mais les choses les plus importantes qui sont ressortis sont : 
 - Serge devrait plus communiquer sur son travail en cours pour recevoir du feedback de ses pairs mais aussi du client.
 - Basil devrait mettre plus d'y siens pour le bien du projet.
 - Serge devrait plus expliquer ce qu'il ne comprends pas car à cause de cela il y a un décalage entre nous et nous ne nous comprenons pas.
