@@ -20,22 +20,22 @@ Notre projet contribue à la surveillance des écosystèmes marins et de la qual
 ## Intégration des "R" de l'Économie Circulaire :
 
 ### 1. Refuse (Refuser) :
-   Le projet contribue à la surveillance des éléments chimiques dans l'eau de mer pour identifier et refuser les pratiques nuisibles à l'environnement.
+* Le projet contribue à la surveillance des éléments chimiques dans l'eau de mer pour identifier et refuser les pratiques nuisibles à l'environnement.
 
 ### 2. Reduce (Réduire) :
-   Les données collectées aident à réduire la pollution marine en identifiant les sources de contamination, permettant ainsi des actions correctives pour 
-   diminuer les rejets nocifs.
+* Les données collectées aident à réduire la pollution marine en identifiant les sources de contamination, permettant ainsi des actions correctives pour 
+diminuer les rejets nocifs.
 
 ### 3. Reuse (Réutiliser) : 
-   Les sondes sont conçues pour être durables, réduisant ainsi la production de déchets électroniques. Les composants peuvent être réutilisés pour de 
-   nouveaux équipements.
+* Les sondes sont conçues pour être durables, réduisant ainsi la production de déchets électroniques. Les composants peuvent être réutilisés pour de 
+nouveaux équipements.
 
 ### 4. Recycle (Recycler) :
-   Les matériaux de la sonde sont sélectionnés pour faciliter leur recyclage une fois l'appareil hors d'usage. La conception envisage l'utilisation de 
-   matériaux recyclés et des processus de fabrication respectueux de l'environnement.
+* Les matériaux de la sonde sont sélectionnés pour faciliter leur recyclage une fois l'appareil hors d'usage. La conception envisage l'utilisation de 
+matériaux recyclés et des processus de fabrication respectueux de l'environnement.
 
 ### 5. Upcycling (Surcyclage) :
-La conception envisage la possibilité de réutiliser les composants ou matériaux dans des applications de qualité supérieure après leur cycle de vie initial, s'inspirant ainsi des pratiques durables de marques comme Patagonia.
+* La conception envisage la possibilité de réutiliser les composants ou matériaux dans des applications de qualité supérieure après leur cycle de vie initial, s'inspirant ainsi des pratiques durables de marques comme Patagonia.
 
 
 ***
