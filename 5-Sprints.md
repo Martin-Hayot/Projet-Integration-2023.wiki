@@ -41,7 +41,7 @@ Elle a eu lieu le jeudi 05/10/2023 au environ de 13h. Tous les membres de l'équ
 
 ## Sprint Planning Meeting (Martin)
 
-Le 08/10/2023 à 11h a débuté la réunion pour le 2 sprints. 
+**Le 08/10/2023 à 11h a débuté la réunion pour le 2 sprints. **
 
 La réunion à eu lien sur Discord. Etait présent tous les membre à l'exception de Basil. La réunion a duré 1h25.
 
@@ -99,7 +99,7 @@ Nous avons mis en place le systeme de point lors du sprint 3. Nous avons donc no
 
 ## Sprint Planning (Martin) : 
 
-A eu lieu le 12/11/23.
+**A eu lieu le 12/11/23.**
 
 Planning du sprint : 
 - Samuel : 
@@ -135,7 +135,7 @@ Lors de cette sprint review, nous avons surtout présenté nos User Stories pers
 
 ## Sprint Retrospective (Jarod)
 
-A eu lieu le 23/11/23 à 10h30 et a duré 45 minutes.
+**A eu lieu le 23/11/23 à 10h30 et a duré 45 minutes.**
 
 Pour ce sprint rétrospective, nous avons commencé par parler des problèmes du projet, le temps de passe les US dans les pulls requests est assez élevé. Ceci s’explique par notre emploi du temps assez différent pour chaque membre du groupe, certaine personne sont disponibles pour faire une review au moment où l’autre personne est occupé par son emploi du temps. Une autre explication est le manque de réactivité de certain membre du groupe.
 
@@ -152,7 +152,7 @@ Pour ce qui est des bonnes choses, la communication entre le groupe est bien mie
 
 ## Sprint Planning (Serge) :
 
-A eu lieu le 23/11/23.
+**A eu lieu le 23/11/23.**
 
 Planning du sprint :
 
@@ -193,4 +193,4 @@ vélocité : 50
 
 vélocité: 10
 
-**Vélocité Total : 200**
+**Vélocité Total : 245**
