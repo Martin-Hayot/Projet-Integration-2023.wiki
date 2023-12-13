@@ -54,23 +54,23 @@ Une data est associée à un diagnostic (1,1) et un diagnostic peut avoir plusie
 ![image](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92597536/ab20cd24-116f-42d5-9d3c-6dc85551f7e8)
 
 # [API](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/API#Api)
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-[Lien vers la liste des endpoints documentés](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/Documentation-de-l'API)
+## [Lien vers la liste des endpoints documentés](https://martin-hayot.github.io/Projet-Integration-2023/)
 
-[ Pour rappel :
 
-- Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées, choix de nommage, technologie utilisée… Les noms et conventions utilisés sont cohérents.
-- La documentation de l'API est accessible depuis le Wiki. Elle est claire et bien organisée.
-- "Pour chaque ressource, une section détaille :
-    - la description de la ressource
-    - les endpoints associés et les méthodes pour y accéder
-    - les éventuels paramètres disponibles
-    - un exemple de requête
-    - un exemple de réponse"
-- L'API respecte globalement les principes REST
-- Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl). Tous les étudiants peuvent en expliquer le fonctionnement.
-- Le groupe utilise un outil adéquat dédié pour tester son API lors du développement]
+![doc-api-g-sonde](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/116266177/ec695327-92c8-4ac8-8af9-91b2303e3824)
+
+
+### Explication
+Nous sommes parti sur une architecture RESTful avec Express.js (nodejs). 
+
+Nous avons adopté une architecture basé sur les routes. Un fichier gère une route. 
+
+Nous avons choisis cet architecture car elle est facile d'utilisation et direct et elle est destiné au api de petite à taille moyenne ce qui nous décrit parfaitement. Nous avons pensé à utiliser l'architecture MVC proposé par Serge mais suite à des discussions nous avons décidé de ne pas choisir cet architecture.
+
+Nous avons essayé de respecter au mieux les conventions de nommages REST sauf quelques exceptions (les routes d'authentification).
+Nous avons déployé une documentation sur GitHub qui n'est pas interactive mais nous avons créer un serveur en local permettant d'utiliser cet même documentation de manière intéractive et donc pour faire des tests. Nous avons aussi beaucoup utilisé Postman en jusqu'à la fin du projet pour la rapidité et facilité d'utilisation.
+
 
 # Structure de fichiers
 ```
