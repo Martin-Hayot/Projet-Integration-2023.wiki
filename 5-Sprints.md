@@ -4,7 +4,7 @@
 
 N'étant pas certain de la composition du groupe après le départ de certain de nos membres, nous avons retardé le commencement de notre sprint planing.
 
-Jeudi 28 septembre, nous nous sommes mis d'accord sur la répartition du travail. Nous avons noté la difficulté des US grâce à l'échelle présente dans Github project, nous avons ensuite classé les US par ordre de priorité, sélectionné les US pour ce sprint et nous nous les sommes assignés.
+**Jeudi 28 septembre**, nous nous sommes mis d'accord sur la répartition du travail. Nous avons noté la difficulté des US grâce à l'échelle présente dans Github project, nous avons ensuite classé les US par ordre de priorité, sélectionné les US pour ce sprint et nous nous les sommes assignés.
 
 * Samuel : S'occupe de la partie électronique.
 * Serge : S'occupe de la DB.
@@ -15,7 +15,7 @@ Jeudi 28 septembre, nous nous sommes mis d'accord sur la répartition du travail
 Lors du reprint reviews notre équipe .  Nous avons présnté à l'équipe enseignante (Mr Van Dormael et Vroman) et aux étudiants l'avancement de notre projet. A proprement parlé nous n'avons pas pu présenté une fonctionnalité; cependant la structure de la base de données a été mise en place.
 Un test avec le Raspberry pi a été fait ou suite à un clique le microcontroleur envoyait des données aléatoires à l'application 
 ## Sprint Retrospective (Serge)
-Elle a eu lieu le jeudi 05/10/2023 au environ de 13h. Tous les membres de l'équipe était présente à l'exception de Martin qui était en convalescence. Nous avons a eu à faire une auto-critique du travail accompli; dans ce sens,
+Elle a eu lieu le **jeudi 05/10/2023 au environ de 13h**. Tous les membres de l'équipe était présente à l'exception de Martin qui était en convalescence. Nous avons a eu à faire une auto-critique du travail accompli; dans ce sens,
 - Basil à quant à lui reconnu qu'il doit travailler plus
 - Sur le plan éléctronique Samuel avance mais à quelques soucis en ce qui concerne les données qui sont parfois visibles en hautes fréquence mais pas en basse fréquence. Il a pris un rendez-vous avec Mr Dewulf pour en parler et trouver un solution.
 - Martin doit nous expliquer la barre de navigation et surtout l'outil qu'il utilise afin que nous puissions y travailler aussi.
@@ -34,7 +34,7 @@ Elle a eu lieu le jeudi 05/10/2023 au environ de 13h. Tous les membres de l'équ
              * Avancement sur le wiki (Jarod)
 
 
-- Diamnche à 11h nous avons une réunion en distancielle afin de voir l'avancement de chacun sur les nouvelles tâches.
+- **Diamnche à 11h** nous avons une réunion en distancielle afin de voir l'avancement de chacun sur les nouvelles tâches.
 - Le lien du clokify doit être mis à jour  dans le wiki et les membres de l'équipe qui ne font pas encore parti doivent être invités
 
 # Sprint 2
@@ -55,7 +55,7 @@ Martin nous a présenté les outils Ionic, Capacitor et  TailWindCSS
 - US Visualisation des graphiques sur l'état d'un composant d'un aquarium.
 - US Page d'accueil à finaliser: Basil
 
-Le mercredi à 14h nous feront une réunion pour voir l'état d'avancement et préparer la présentation de jeudi prochain
+**Le mercredi à 14h** nous feront une réunion pour voir l'état d'avancement et préparer la présentation de jeudi prochain
 
 ## Sprint restrospective (Basil)
 
@@ -80,7 +80,7 @@ Nous allons ajouter dans le github Project l'analyse authentification et l'archi
 
 ## Sprint Retrospective (Samuel)
 
-Nous avons fait le sprint rétrospective à 11h le 12/11/23 et elle a duré 1H30.
+Nous avons fait le sprint rétrospective à **11h le 12/11/23 et elle a duré 1H30**.
 
 Jarod a proposé de commencé par parler de comment c'était passé le jours avant la sprint review. Martin a review la pull request de Serge et Il a trouvé que Martin était un peu aller trop fort dans les commentaires. Nous avons conclu que les commentaires sont nécessaire mais qu'il faut aussi avancer pour conclure le projet dans les temps. 
 
