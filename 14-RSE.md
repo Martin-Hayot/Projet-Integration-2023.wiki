@@ -34,6 +34,8 @@ Les matériaux de la sonde sont sélectionnés pour faciliter leur recyclage une
 ### 5. Upcycling (Surcyclage) :
 La conception envisage la possibilité de réutiliser les composants ou matériaux dans des applications de qualité supérieure après leur cycle de vie initial, s'inspirant ainsi des pratiques durables de marques comme Patagonia.
 
+
+***
 En intégrant ces principes dans la conception, l'utilisation et le cycle de vie de la sonde, le projet s'inscrit dans une logique d'économie circulaire, visant à minimiser les déchets et à maximiser l'utilisation durable des ressources. La surveillance des éléments chimiques favorise une utilisation plus efficace et durable des ressources marines, évitant la surutilisation. Elle permet aussi de tracker la pollution et avoir de l'eau de qualité, indispensable pour le secteur primaire et le bon développement de l'économie
 
 ## Responsabilité Sociale et Environnementale (RSE) :
