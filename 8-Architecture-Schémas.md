@@ -71,3 +71,68 @@ Une data est associée à un diagnostic (1,1) et un diagnostic peut avoir plusie
 - L'API respecte globalement les principes REST
 - Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl). Tous les étudiants peuvent en expliquer le fonctionnement.
 - Le groupe utilise un outil adéquat dédié pour tester son API lors du développement]
+
+# Structure de fichiers
+```
+Projet-Integration-2023 
+├─ README.md
+│
+├─ .github/workflows
+│  └─ config.yml
+│
+├─ backend
+│  ├─ .env
+│  │   
+│  ├─ middleware
+│  │   └─ ...
+│  ├─ models
+│  │   └─ ...
+│  ├─ routes
+│  │   └─ ...
+│  ├─ tests
+│  │   └─ ...
+│  ├─ server.js
+│  └─ package.json
+│
+└─ g-sonde (frontend)
+   ├─ dist
+   │   └─ index.html
+   │   
+   ├─ .env
+   │   
+   ├─ src
+   │   ├─ Assets
+   │   │   └─ ...
+   │   ├─ Components
+   │   │   └─ ...
+   │   ├─ Pages
+   │   │   └─ ...
+   │   ├─ tests
+   │   │   └─ ...
+   │   └─ main.tsx
+   │
+   └─ package.json
+```
+
+## Explication de la structure du projet
+
+.github/workflows est le fichier qui contient tout les fichiers propre a Github actions (tests automatiques et du déploiement continu.
+
+g-sonde est la partie frontend du projet, voici comment elle est structurée :
+
+* Assets, contenant toutes les images que nous utilisons pour l'application
+* Components, pour tous les composants que nous réutilisons dans les pages
+* main.tsx, le fichier principal du frontend
+* .env, contient l'adresse du backend
+* tests, contient les tests
+
+La structure du backend :
+
+* config, contenant la configuration pour les connexions
+* middleware permettant de rajouter de la sécurité dans le système de connexion
+* models, contenant tous les modèles des données qu'on va récupérer et envoyer
+* routes, contenant toutes les routes pour accéder au backend.
+* index.js permettant de lancer le backend
+* package.json contenant toutes les librairies externes qu'on utilise.
+* .env, contient tous les credentials et l'adresse du frontend pour la cors
+* tests, contient les tests
