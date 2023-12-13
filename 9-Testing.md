@@ -15,7 +15,7 @@ Pour que vérifier que la sonde communique avec le backend, on a créé un circu
 
 ## Tests physiques
 
-Pour tester la sonde, on l'a plongé dans l'eau et analysé les données reçues. Voici certains tests effectué le long du projet sur le circuit électronique de la sonde, ils sont [ici](https://docs.google.com/document/d/1WZ1pL-XAhpqG0JJ_tg6a7hokj7bO9IhJm1mDZTas31w/edit?usp=sharing)
+Pour tester la sonde, on l'a plongé dans l'eau et analysé les données reçues. Voici certains tests effectué le long du projet sur le circuit électronique de la sonde, ils sont [ici](https://docs.google.com/document/d/1WZ1pL-XAhpqG0JJ_tg6a7hokj7bO9IhJm1mDZTas31w/edit?usp=sharing).
 
 ## Bilan (Qu'avez-vous réalisé comme tests ? Quand ? Comment ? De Quel type ? Que lest votre point de vue ? )
 
