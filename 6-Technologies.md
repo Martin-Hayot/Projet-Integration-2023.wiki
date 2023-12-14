@@ -98,3 +98,7 @@ Grande adoption : Express.js est l'un des frameworks web les plus populaires pou
 
 
 En résumé, MongoDB se démarque par sa modélisation flexible et son évolutivité horizontale vu que notre application est appélée à évoluer, Node.js par ses performances élevées et son évolutivité, et Express.js par sa rapidité de développement et sa modularité. Ces technologies ont été choisies pour leur pertinence dans la création d'applications modernes et évolutives, et elles ont une adoption significative dans l'industrie du développement web.
+
+# Partie électronique 
+
+Voir point 4 intégration (notamment le Google doc qui explique les problèmes et les choix de composants)
