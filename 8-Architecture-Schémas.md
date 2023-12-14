@@ -49,9 +49,11 @@ Un composant chimique (ChemicalComponent) peut être rapporté à plusieurs diag
 
 Un diagnostique (diagnostic) peut être rapporté à plusieurs composants chimiques (1,n) et permet d'avoir les mesure et fréquences réelle mesurées
 
-Une categorie peut posséder plusieurs catégories (1,n) et il est lié à un seul Ticket (1,1)
+Une catégorie peut posséder plusieurs catégories (1,n) et il est lié à un seul Ticket (1,1)
 
 Une data est associée à un diagnostic (1,1) et un diagnostic peut avoir plusieurs data(1,n)
+
+Pour créer le schéma MongoDB avec Nodejs, nous avons utilisé Mongoose.
 
 
 # Archi Sonde
