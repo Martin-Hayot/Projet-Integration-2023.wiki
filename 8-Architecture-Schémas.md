@@ -68,7 +68,7 @@ Pour créer le schéma MongoDB avec Nodejs, nous avons utilisé Mongoose.
 
 
 ### Explication
-Nous sommes parti sur une architecture RESTful avec Express.js (nodejs). 
+Nous sommes parti sur une architecture RESTful ([avec cette convention de nommage](https://restfulapi.net/resource-naming/)) avec Express.js (nodejs). 
 
 Nous avons adopté une architecture basé sur les routes. Un fichier gère une route. 
 
