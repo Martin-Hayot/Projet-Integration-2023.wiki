@@ -17,11 +17,12 @@ Le fichier de configuration peut être trouvé [ici](https://github.com/Martin-H
 - On sauvegarde le processus pm2
 ### Frontend
 - On va dans le dossier src du frontend
-- On supprime le dossier tests/ qui est inutile en production et qui créé un bug de compilation à cause de la librairie jest
+- On supprime le dossier tests/ qui est inutile en production et qui créait un bug de compilation à cause de la librairie jest
 - On va dans le dossier racine du frontend
-- On installe les dépendances en sudo car la dépendance vite est [bugger](https://github.com/vitejs/vite/issues/13775) sur linux et au niveau de ces syboliques, sudo permet d'installer le package là où vite l'attend
+- On installe les dépendances en sudo, car la dépendance vite est [bugger](https://github.com/vitejs/vite/issues/13775) sur linux et au niveau de ces symboliques, sudo permet d'installer le package là où vite l'attend
 - On build le frontend
 - Une fois le projet build, on supprime le node_modules car ce fichier a été créé avec les droits root, ça veut dire que github actions ne peut pas les supprimer quand il fera son checkout
+- On copie les fichiers buildés dans un autre répertoire pour rendre le site toujours disponible même si le build crash
 - On redémarre le serveur nginx pour qu'il utilise les nouveaux fichiers du front que l'on vient de build
 
 # Tests automatiques
