@@ -1,6 +1,10 @@
 # Architecture du projet
 ![Architecture](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/0a3c79a1-d354-457b-b604-59f2ae0f0adf)
 
+# Diagramme de flux
+
+![untitled (1)](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/116266177/04cec3e0-4ade-478b-818d-687a6dfff0c5)
+
 ## Explication du schéma
 * Dans la partie `client` il y a deux entités, l'utilisateur (qu'il soit enregistrer ou pas, admin ou pas) et la sonde, la différence entre ces deux entités est que, l'utilisateur va passer par une interface utilisateur, le `frontend` pour interagir avec l'ensemble du projet alors que la sonde va directement communiquer avec le `backend`.
 
