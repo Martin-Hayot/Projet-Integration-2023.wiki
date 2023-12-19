@@ -1,63 +1,7 @@
- # [Bilan des implémentations individuelles d'US](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#Bilan-des-implémentations-individuelles-dus)
-
-## [US perso étudiant 1 [Samuel Lambert]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-1-Samuel-Lambert)
-
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle)
-- [lien vers la description de la US](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=42020141)
-- [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
-
-[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]
-
-[Pour chaque étudiant :
-
-- mettre le lien vers sa US personnelle
-- mettre le lien vers le fichier de checklist déposé sur Teams, rempli par un autre étudiant qui a vérifié et validé la bonne rédaction complète de la US)]
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle)
-- [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
-
-[Pour chaque étudiant, le lien vers sa vidéo déposée sur Teams qui présente sa US personnelle. L'étudiant dépose sur Teams une vidéo de présentation de sa US personnelle et fourni le lien dans le wiki. Ce peut être une vidéo très simple, enregistrée comme une réunion Teams par exemple. La vidéo ne doit pas dépasser 10 min.
-
-Cette vidéo doit contenir :
-
-- i. Faire une démo, montrer que ça fonctionne, ce que ça fait.
-- ii. Montrer que la description de cette US se trouve dans le backlog et qu'elle semble bien complète (ordre clair dans le backlog, titre, valeur, description, maquettes, scénarios de validation, découpe en tâches)"
-- iii. Montrer que cette US se trouve dans votre gestionnaire de tâche, de manière claire, au bon endroit, avec la bonne personne assignée, complétée comme il se doit
-- iv. Montrer les commits git liés à votre US, quand ils ont eu lieux, l'utilisateur qui les a réalisé, dans quelle branche, avec des noms clairs
-- v. Expliquer techniquement comment votre US fonctionne, si besoin avec des schémas, par exemple pour une fonctionnalité web : montrer le code du frontend intéressant, comment les actions sont gérées, comment l'information arrive au backend, comment le backend traite, comment la DB est utilisée, comment l'information revient, comment elle est traitée en front end pour mettre à jour, les api utilisées, la logique, etc...
-- vi. Expliquer ce que vous avez réalisé pour le testing de votre fonctionnalité. (test par un autre membre du groupe pour valider, mais surtout avec les outils pour automatiser les tests, ainsi que l'avis du client.) ]
-
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo-vidéo#3-bilan)
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
-
-## [US perso étudiant 2 [nom étud. 2]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-2-nom-étud-2)
-
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle-1)
-- [lien vers la description de la US](https://url_to_fill/)
-- [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
-
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle-1)
-- [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
-
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-1)
-
-## [US perso étudiant 3 [Jarod]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vid%C3%A9o#us-perso-%C3%A9tudiant-3-jarod)
-
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vid%C3%A9o#1-analyse-de-la-us-individuelle-2)
-- [lien vers la description de la US](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)
-- [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
-
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle-2)
-- [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/s/Projetdintgrationtudiants2023-G3-SondeAquarium/ERlQG4m-XplFsqFsKjlv7g8BFl9A4cRjLowsKWh7SZ34ig?e=awtfXI)
-
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-2)
-
-## [US perso étudiant 4 [nom étud. 4]](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#us-perso-étudiant-4-nom-étud-4)
-
-### [1. Analyse de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#1-analyse-de-la-us-individuelle-3)
-- [lien vers la description de la US](https://url_to_fill/)
-- [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
-
-### [2. Présentation de la US individuelle](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#2-présentation-de-la-us-individuelle-3)
-- [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
-
-### [3. Bilan](https://github.com/Martin-Hayot/Projet-Integration-2023/wiki/19-US-personelles-vidéo#3-bilan-3)
+| Nom                    | Pseudo Github | US personelle                                                                                | Vidéo |
+| ---------------------- | ------------- | -------------------------------------------------------------------------------------------- | ----- |
+| Martin Hayot           | Martin-Hayot  | [US 20](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=44819524)         | [US 20](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/[USPERSO-MARTIN_HAYOT.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/USPERSO-MARTIN_HAYOT.mp4?csf=1&web=1&e=lgnCno)?csf=1&web=1&e=lgnCno)         |
+| Samuel Lambert         | Samaze123     | [US 17](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=42020141) | [US 17](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/[Video_US_Perso-Samuel_Lambert.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/Video_US_Perso-Samuel_Lambert.mp4?csf=1&web=1&e=Vuqz9k)?csf=1&web=1&e=Vuqz9k) 
+| Jarod Boulanger-Flémal | JarodEphec    | [US 12](https://github.com/users/Martin-Hayot/projects/2?pane=issue&itemId=39939662)         | [US 12](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/Jarod.mp4?csf=1&web=1&e=nswDSi)         |
+| Basil Huwart           | bahuwart      | [US 19](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=43659327) | [US 19](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/[USpersoBasilHuwart_A_ADAPTER.mkv](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/USpersoBasilHuwart_A_ADAPTER.mkv?csf=1&web=1&e=1mY449)?csf=1&web=1&e=1mY449) |
+| Serge KOUVAHE          | kouvahe81     | [US 18](https://github.com/users/Martin-Hayot/projects/2/views/1?pane=issue&itemId=39939875) | [US 18](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G3-SondeAquarium/Documents%20partages/G3-SondeAquarium/vid%C3%A9osUSperso/US18%20KOUVAHE%20Serge.mp4?csf=1&web=1&e=I2aBxJ) |
