@@ -45,3 +45,7 @@
 
 ![Capture d’écran 2023-12-20 140112](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/de773d14-e09c-44cf-9a86-bdfe6255cc58)
 
+## Page admin de gestion de tickets
+
+![Capture d'écran 2023-12-20 144032](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/465208d9-89a1-427d-9d01-9603235732ff)
+
