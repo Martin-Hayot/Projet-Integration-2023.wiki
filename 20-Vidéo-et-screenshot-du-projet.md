@@ -12,10 +12,10 @@
 ![Capture d'écran 2023-12-20 135454](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/a8e5a719-a051-4425-b3db-5b6dad84ae39)
 
 
+
 ## Page des graphiques
-![Capture d'écran 2023-12-18 214719](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/e7f4d77f-9441-4407-a29d-4025abedaacc)
 
-
+![Capture d'écran 2023-12-18 214719](https://github.com/Martin-Hayot/Projet-Integration-2023/assets/92374656/f0b606da-9f9b-43ef-bda4-8aa014009132)
 
 ## Menu
 
